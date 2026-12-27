@@ -1,6 +1,6 @@
-# GTA 7
+# Sacred Holes
 
-**Play it in your browser (no install): https://daniel38016.github.io/gta7/**
+**Play it in your browser (no install): https://daniel38016.github.io/sacred-holes/**
 
 A 3D open-city action and driving game built with JavaScript and three.js. Best in a desktop browser with a keyboard, a mouse and a graphics card. If it stutters, lower Graphics in Settings.
 
@@ -29,9 +29,9 @@ Directed by Daniel Fekadu and built with AI coding agents. This repo holds the r
 
 ## Also in this repo
 
-- `gta7.sh`: a small arcade shooter in pure Bash. Run it with `bash gta7.sh` in a Linux or WSL terminal.
+- `sacred-holes.sh`: a small arcade shooter in pure Bash. Run it with `bash sacred-holes.sh` in a Linux or WSL terminal.
 - `proc_check.sh`: prints load average, memory, kernel version and disk usage from `/proc`.
 
 ## Disclaimer
 
-This is an independent hobby project. It is not affiliated with or endorsed by Rockstar Games, Take-Two Interactive or the Grand Theft Auto series.
+This is an independent hobby project.

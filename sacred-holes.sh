@@ -1,5 +1,5 @@
 #!/bin/bash
-# GTA 7 - Terminal Shooter - run: bash gta7.sh
+# Sacred Holes - Terminal Shooter - run: bash sacred-holes.sh
 # Controls: A/D or arrow keys = move, SPACE = shoot, Q = quit
 W=30; H=20
 px=$((W/2)); score=0; lives=3; tick=0; speed=6
@@ -41,7 +41,7 @@ ex=("${nex[@]}"); ey=("${ney[@]}")
 ((score>0 && score % 100 == 0 && speed>2)) && ((speed--, score+=10))
 fi
 ((lives<=0)) && break
-out="\e[H\e[1;36m GTA 7  SCORE: $score   LIVES: $lives   (A/D move, SPACE shoot, Q quit)\e[0m\n"
+out="\e[H\e[1;36m Sacred Holes  SCORE: $score   LIVES: $lives   (A/D move, SPACE shoot, Q quit)\e[0m\n"
 for ((r=0; r<H; r++)); do
 line=""
 for ((c=0; c<W; c++)); do
