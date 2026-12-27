@@ -1,0 +1,28 @@
+{
+  "name": "GTA 7",
+  "short_name": "GTA 7",
+  "description": "An open-city driving and crime story in the coastal town of Port Merrow.",
+  "start_url": "/gta7/",
+  "scope": "/gta7/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#10151c",
+  "theme_color": "#10151c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

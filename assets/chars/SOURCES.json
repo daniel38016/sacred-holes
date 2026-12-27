@@ -1,0 +1,302 @@
+[
+ {
+  "file": "chars/rb_hero.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Male_Adult_12 (rb_hero)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_12",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Adults/Male_Adult_12/Export/Male_Adult_12.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.8069m, hipHeight 0.8961m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, UASTC+RDO+zstd normal, 512px derived metallicRoughness); 6722 tris; Meshopt compressed (1764.7 KB). Grounded crime-drama lead (denim jacket, white tee, jeans, sneakers); no logos or insignia found."
+ },
+ {
+  "file": "chars/rb_hero_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Male_Adult_12 (rb_hero)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_12",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Male_Adult_12 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3300 tris; Meshopt compressed (154.3 KB)."
+ },
+ {
+  "file": "chars/rb_cop_1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Police_Male_03 (rb_cop_1)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Police_Male_03",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Professions/Police_Male_03/Export/Police_Male_03.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.8564m, hipHeight 0.8975m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, UASTC+RDO+zstd head normal & ETC1S body/gear normal, 512px derived metallicRoughness); 12445 tris; Meshopt compressed (1614.6 KB). Uniformed patrol officer with cap and duty belt; generic POLICE patches replaced with PORT MERROW POLICE; pistol serial number painted out."
+ },
+ {
+  "file": "chars/rb_cop_1_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Police_Male_03 (rb_cop_1)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Police_Male_03",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Police_Male_03 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3297 tris; Meshopt compressed (190.8 KB)."
+ },
+ {
+  "file": "chars/rb_cop_2.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Police_Male_06 (rb_cop_2)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Police_Male_06",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Professions/Police_Male_06/Export/Police_Male_06.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.8115m, hipHeight 0.8958m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, UASTC+RDO+zstd normal, 512px derived metallicRoughness); 7492 tris; Meshopt compressed (1596.0 KB). Tactical vest detective/officer; real-style belt shield ('LIEUTENANT S. BORN ... DEPARTMENT') inpainted out with surrounding belt and denim; front and back vest patches replaced with PORT MERROW POLICE."
+ },
+ {
+  "file": "chars/rb_cop_2_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Police_Male_06 (rb_cop_2)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Police_Male_06",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Police_Male_06 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3299 tris; Meshopt compressed (149.0 KB)."
+ },
+ {
+  "file": "chars/rb_ped_01.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Business_Female_01 (rb_ped_01)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Female_01",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Professions/Business_Female_01/Export/Business_Female_01.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.7404m, hipHeight 0.9238m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 8966 tris; Meshopt compressed (915.5 KB). Adult woman in black blazer, white blouse, and slacks; no logos or insignia found."
+ },
+ {
+  "file": "chars/rb_ped_01_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Business_Female_01 (rb_ped_01)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Female_01",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Business_Female_01 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3300 tris; Meshopt compressed (182.5 KB)."
+ },
+ {
+  "file": "chars/rb_ped_02.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Business_Female_02 (rb_ped_02)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Female_02",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Professions/Business_Female_02/Export/Business_Female_02.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.7288m, hipHeight 0.9231m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 8640 tris; Meshopt compressed (989.0 KB). Older adult woman with glasses in burgundy jacket and dark trousers; no logos or insignia found."
+ },
+ {
+  "file": "chars/rb_ped_02_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Business_Female_02 (rb_ped_02)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Female_02",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Business_Female_02 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3299 tris; Meshopt compressed (210.3 KB)."
+ },
+ {
+  "file": "chars/rb_ped_03.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Female_Adult_04 (rb_ped_03)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_04",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Adults/Female_Adult_04/Export/Female_Adult_04.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.7659m, hipHeight 0.927m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 9284 tris; Meshopt compressed (945.5 KB). Young woman in brown leather jacket and olive cargo pants; 'Fashion by ROCKETBOX' script on cargo pocket flap painted out."
+ },
+ {
+  "file": "chars/rb_ped_03_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Female_Adult_04 (rb_ped_03)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_04",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Female_Adult_04 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3299 tris; Meshopt compressed (194.3 KB)."
+ },
+ {
+  "file": "chars/rb_ped_04.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Female_Adult_11 (rb_ped_04)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_11",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Adults/Female_Adult_11/Export/Female_Adult_11.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.7364m, hipHeight 0.9237m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 8896 tris; Meshopt compressed (945.4 KB). Adult woman in brown knit sweater dress, belt, and boots; no logos or insignia found."
+ },
+ {
+  "file": "chars/rb_ped_04_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Female_Adult_11 (rb_ped_04)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_11",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Female_Adult_11 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3300 tris; Meshopt compressed (185.2 KB)."
+ },
+ {
+  "file": "chars/rb_ped_05.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Female_Adult_17 (rb_ped_05)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_17",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Adults/Female_Adult_17/Export/Female_Adult_17.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.751m, hipHeight 0.9234m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 8516 tris; Meshopt compressed (891.8 KB). Casual adult woman in green tee and light jeans; two 'Fashion by ROCKETBOX' prints (chest and lower hem) painted out."
+ },
+ {
+  "file": "chars/rb_ped_05_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Female_Adult_17 (rb_ped_05)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_17",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Female_Adult_17 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3300 tris; Meshopt compressed (188.1 KB)."
+ },
+ {
+  "file": "chars/rb_ped_06.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Business_Male_04 (rb_ped_06)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_04",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Professions/Business_Male_04/Export/Business_Male_04.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.8009m, hipHeight 0.8961m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 7326 tris; Meshopt compressed (779.9 KB). Adult man in charcoal vest, grey dress shirt, and trousers; no logos or insignia found."
+ },
+ {
+  "file": "chars/rb_ped_06_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Business_Male_04 (rb_ped_06)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_04",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Business_Male_04 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3300 tris; Meshopt compressed (144.4 KB)."
+ },
+ {
+  "file": "chars/rb_ped_07.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Business_Male_05 (rb_ped_07)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_05",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Professions/Business_Male_05/Export/Business_Male_05.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.8018m, hipHeight 0.8961m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 7164 tris; Meshopt compressed (741.6 KB). Older adult man in dark plaid suit and purple shirt; no logos or insignia found."
+ },
+ {
+  "file": "chars/rb_ped_07_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Business_Male_05 (rb_ped_07)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_05",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Business_Male_05 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3300 tris; Meshopt compressed (146.8 KB)."
+ },
+ {
+  "file": "chars/rb_ped_08.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Male_Adult_04 (rb_ped_08)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_04",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Adults/Male_Adult_04/Export/Male_Adult_04.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.8686m, hipHeight 0.8959m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 8684 tris; Meshopt compressed (924.3 KB). Young man in black leather jacket, teal tee, cargo pants, and sneakers; 'Fashion by ROCKETBOX' leather waistband label painted out."
+ },
+ {
+  "file": "chars/rb_ped_08_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Male_Adult_04 (rb_ped_08)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_04",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Male_Adult_04 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3300 tris; Meshopt compressed (184.1 KB)."
+ },
+ {
+  "file": "chars/rb_ped_09.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Male_Adult_06 (rb_ped_09)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_06",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Adults/Male_Adult_06/Export/Male_Adult_06.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.8313m, hipHeight 0.896m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 7456 tris; Meshopt compressed (903.6 KB). Adult man in red henley shirt and dark jeans; small triangle apparel logo on lower shirt hem painted out."
+ },
+ {
+  "file": "chars/rb_ped_09_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Male_Adult_06 (rb_ped_09)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_06",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Male_Adult_06 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3300 tris; Meshopt compressed (187.5 KB)."
+ },
+ {
+  "file": "chars/rb_ped_10.glb",
+  "title": "Microsoft Rocketbox Avatar LOD0: Construction_Male_07 (rb_ped_10)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Construction_Male_07",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Converted from Assets/Avatars/Professions/Construction_Male_07/Export/Construction_Male_07.fbx to identity metre-scale (+Y up, +Z forward, feet y=0, height 1.8388m, hipHeight 0.8961m); merged facial bone weights into Bip01_Head and pruned to 53 canonical Bip01_* underscore bones; max 4 influences; KTX2 textures (1024px ETC1S color, ETC1S high-quality normal, 512px derived metallicRoughness); 8058 tris; Meshopt compressed (840.1 KB). Construction worker in orange hi-vis vest, blue work coveralls, and hard hat; red workwear brand pocket tab painted out."
+ },
+ {
+  "file": "chars/rb_ped_10_lod1.glb",
+  "title": "Microsoft Rocketbox Avatar LOD1: Construction_Male_07 (rb_ped_10)",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Construction_Male_07",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27; exact license saved to chars/ROCKETBOX_LICENSE.txt.",
+  "modifications": "Skinned LOD1 decimation of Construction_Male_07 sharing identical 53-bone Bip01_* skeleton; 512px KTX2 ETC1S color textures; 3299 tris; Meshopt compressed (163.0 KB)."
+ },
+ {
+  "file": "chars/moves.bin",
+  "title": "Microsoft Rocketbox motion capture",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Animations",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27 for Rocketbox mocap clips (idle, idle_b, idle_f, walk, walk_f, run, sprint, talk, phone, cower base); see accompanying Quaternius CC0 1.0 entry for retargeted clips.",
+  "modifications": "Converted from FBX at commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9, trimmed and packed; the aim, jump, drive, hit and death clips come from tools/people/source/rb_anims.glb."
+ },
+ {
+  "file": "chars/moves.bin (Quaternius-derived clips: jump, reload_pistol, drive, hit, death)",
+  "title": "Quaternius Universal Animation Library [Standard] Clips Retargeted to Bip01",
+  "sourceUrl": "https://quaternius.itch.io/universal-animation-library",
+  "author": "Quaternius",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "verified": "Verified CC0 1.0 Universal on 2026-12-27 via bundled License.txt in /agent/assets-src/chars/ual1/LICENSE and chars/SOURCES.json.",
+  "modifications": "Packed into moves.bin by tools/people/build_moves.mjs from tools/people/source/rb_anims.glb. Retargeted Jump_Loop (jump), Pistol_Reload (reload_pistol), Driving_Loop (drive, with 2-bone IK steering-wheel polish), Hit_Chest (hit), and Death01 (death, floor-aligned) onto canonical 53-bone Bip01_* skeleton at 30 fps inside chars/rb_anims.glb."
+ },
+ {
+  "file": "chars/rb.json",
+  "title": "Rocketbox Character & Animation Manifest",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Generated by tools/rocketbox/compress_assets.mjs on 2026-12-27 from Rocketbox MIT avatars and animation clips.",
+  "modifications": "Manifest listing Rocketbox avatars (heights, hipHeights, LOD0/LOD1 files), 24 clips with measured ground speeds and sources, and Bip01_R_Hand weapon socket transform."
+ },
+ {
+  "file": "chars/moves.json",
+  "title": "Clip list for moves.bin",
+  "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Animations",
+  "author": "Microsoft",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "verified": "Verified MIT License (Copyright (c) 2020 Microsoft) from root LICENSE.md on 2026-12-27 for Rocketbox mocap clips (idle, idle_b, idle_f, walk, walk_f, run, sprint, talk, phone, cower base); see accompanying Quaternius CC0 1.0 entry for retargeted clips.",
+  "modifications": "Written by tools/people/build_moves.mjs"
+ }
+]
