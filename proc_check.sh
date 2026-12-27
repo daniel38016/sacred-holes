@@ -1,5 +1,5 @@
 #!/bin/bash
-# Quick /proc diagnostics for DCT3 prep
+# Quick /proc diagnostics
 
 echo "=== Load Average (/proc/loadavg) ==="
 cat /proc/loadavg
