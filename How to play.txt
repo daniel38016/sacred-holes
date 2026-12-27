@@ -1,0 +1,32 @@
+HOW TO PLAY GTA 7
+
+You need Windows 10 or 11 and Edge or Chrome. There is nothing to install.
+
+START
+  1. Double-click "Play GTA 7" in this folder.
+  2. If Windows asks, click "Run". If a blue box appears, click
+     "More info", then "Run anyway".
+  3. The game opens in your browser. Keep the black window open
+     while you play.
+
+  To stop, close the browser tab, then the black window.
+  Keep all the files in this folder together.
+
+CONTROLS
+  W A S D or arrows    drive or walk
+  Mouse                look
+  E                    get in or out of a car
+  Space                handbrake, or jump on foot
+  Shift                sprint
+  1                    put gun away
+  2  3  4  5  6        pistol, SMG, shotgun, rifle, rocket launcher
+                       (or turn the mouse wheel)
+  Right mouse button   aim
+  Left mouse button    fire (F also works)
+  R                    reload, or put the car back on its wheels
+  C                    look back
+  H                    horn
+  P or Esc             pause
+
+IF IT RUNS SLOWLY
+  Open Settings in the game menu and lower Graphics.
