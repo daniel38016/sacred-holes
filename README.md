@@ -2,26 +2,24 @@
 
 **Play it in your browser (no install): https://daniel38016.github.io/sacred-holes/**
 
-A 3D open-city action and driving game built with JavaScript and three.js. Best in a desktop browser with a keyboard, a mouse and a graphics card. If it stutters, lower Graphics in Settings.
+A dark action game built with JavaScript and three.js: a neon street in heavy rain, leading to a ruined cathedral burning from inside. Best in a desktop browser with a keyboard, a mouse and a graphics card. If it stutters, lower Graphics in Settings.
 
-## Modes
-
-Story, Free roam, Street race and Police chase.
+This is an early build. You can explore the street and the cathedral; enemies and bosses are not in yet.
 
 ## Controls
 
 | Key | Action |
 | --- | --- |
-| W A S D | Drive or walk |
-| Mouse | Look |
-| E | Get in or out of a car |
-| Space | Handbrake or jump |
+| W A S D | Walk |
+| Mouse | Look around |
 | Shift | Sprint |
-| 2 to 6 | Pick a gun |
-| Right mouse button | Aim |
-| Left mouse button | Fire |
-| R | Reload |
-| P | Pause |
+| Space | Jump; hold in the air to glide |
+| Q | Dodge; slide while sprinting |
+| Click or F | Slash |
+| Tab | Lock on |
+| E | Rest at a fire bowl |
+| C | Look back |
+| Esc or P | Pause |
 
 ## How it was made
 

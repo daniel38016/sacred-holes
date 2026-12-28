@@ -689,7 +689,7 @@
   "music": {
     "menu": {
       "file": "music/menu.m4a",
-      "title": "Saltline Nocturne (Menu Ambient)",
+      "title": "Sacred Holes Nocturne (Menu Ambient)",
       "loopStart": 0.12,
       "loopEnd": 73.163469,
       "duration": 73.0435,
@@ -705,7 +705,7 @@
     },
     "radio_b": {
       "file": "music/radio_b.m4a",
-      "title": "Saltline Low: Harbor Haze (Radio B)",
+      "title": "Sacred Holes Low: Harbor Haze (Radio B)",
       "loopStart": 0.12,
       "loopEnd": 65.574535,
       "duration": 65.4545,

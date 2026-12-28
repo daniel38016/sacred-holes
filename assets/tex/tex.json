@@ -149,5 +149,10 @@
     "size": 2.0,
     "roughMean": 0.8,
     "avgColor": "#bcbcbc"
+  },
+  "ashlar": {
+    "size": 3,
+    "roughMean": 0.88,
+    "avgColor": "#bcbcbc"
   }
 }

@@ -1,7 +1,55 @@
-﻿CREDITS AND LICENCES
+﻿SACRED HOLES: CREDITS AND LICENCES
 
-Everything not listed here is original work or dedicated to the public domain (CC0).
+The cathedral, stained glass, neon signs, fire, rain, lettering and logo are original work, made by the game's own code.
+Everything not listed here is original or dedicated to the public domain (CC0).
 The full file-by-file list is in the SOURCES.json files under dist/assets.
+
+======================================================================
+MADE FOR THIS GAME, STEP 2
+======================================================================
+
+Movement and foliage code, church floor, fire, ember, rain ripples, stained glass,
+neon sign atlas, knight statue, bell, candelabra, pew, rubble, cables and greatsword:
+made for this game by Claude, procedurally, without third-party pictures or models.
+    Lettering on the sign atlas uses Anton and Noto Sans CJK (SIL Open Font License 1.1)
+    and DejaVu Sans. The fonts themselves are not part of the game.
+
+======================================================================
+NEW IN SACRED HOLES, STEP 1 (all CC0 1.0, Poly Haven, https://polyhaven.com/license)
+======================================================================
+
+Sandstone Blocks 04, by Rob Tuytel
+    https://polyhaven.com/a/sandstone_blocks_04
+    Used in: tex/ashlar_*
+Denim Fabric 04, by colormass, Rico Cilliers
+    https://polyhaven.com/a/denim_fabric_04
+    Used in: tex/fabric.ktx2
+Decor Shop, by Sergej Majboroda
+    https://polyhaven.com/a/decor_shop
+    Used in: tex/rooms.ktx2
+Witsand Woolshop, by Jenelle van Heerden
+    https://polyhaven.com/a/witsand_woolshop
+    Used in: tex/rooms.ktx2
+Gear Store, by Dimitrios Savva, Jarod Guest
+    https://polyhaven.com/a/gear_store
+    Used in: tex/rooms.ktx2
+Warm Restaurant, by Greg Zaal, Jarod Guest
+    https://polyhaven.com/a/warm_restaurant
+    Used in: tex/rooms.ktx2
+Gym 01, by Sergej Majboroda
+    https://polyhaven.com/a/gym_01
+    Used in: tex/rooms.ktx2
+Comfy Café, by Sergej Majboroda
+    https://polyhaven.com/a/comfy_cafe
+    Used in: tex/rooms.ktx2
+Hotel Room, by Greg Zaal
+    https://polyhaven.com/a/hotel_room
+    Used in: tex/rooms.ktx2
+Reading Room, by Greg Zaal
+    https://polyhaven.com/a/reading_room
+    Used in: tex/rooms.ktx2
+Clean Asphalt (Dimitrios Savva), Asphalt 02 (Rob Tuytel), Concrete Pavement 02 (Charlotte Baglioni),
+Red Brick (Rob Tuytel) and White Stucco (Amal Kumar): sharper copies of textures already in use, in sharp/
 
 ======================================================================
 CREATIVE COMMONS ATTRIBUTION 4.0 (CC BY 4.0)

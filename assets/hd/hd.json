@@ -1,1 +1,11 @@
-{"sets":[],"foliage":false}
+{
+ "sets": [
+  "asphalt",
+  "asphalt_worn",
+  "brick_city",
+  "sand",
+  "sidewalk",
+  "stucco"
+ ],
+ "foliage": true
+}

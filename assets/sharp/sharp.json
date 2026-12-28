@@ -1,0 +1,11 @@
+{
+ "sets": [
+  "ashlar",
+  "asphalt",
+  "asphalt_worn",
+  "brick_city",
+  "sidewalk",
+  "stucco"
+ ],
+ "hero": true
+}
