@@ -1,0 +1,62 @@
+[
+  {
+    "file": "weapons/pistol.glb",
+    "title": "Service Pistol",
+    "sourceUrl": "https://polyhaven.com/a/service_pistol",
+    "author": "Mateusz Sadek",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/service_pistol on 2026-12-27 (Poly Haven CC0 1.0); inspected diffuse map for zero brand marks",
+    "modifications": "Isolated single pistol (_a), decimated to 3494 tris, oriented grip at origin and barrel +Z, Meshopt + 512px KTX2"
+  },
+  {
+    "file": "weapons/rifle.glb",
+    "title": "Sacred Holes Weapon: rifle",
+    "sourceUrl": "procedural://tools/env/build_weapons.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_weapons.py on 2026-12-27; zero brand marks",
+    "modifications": "Original unbranded modular carbine rifle with curved 30rd mag, M-LOK handguard, LPVO optic and sloped stock; 3772 tris; grip at origin, barrel +Z; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "weapons/rocket.glb",
+    "title": "Sacred Holes Weapon: rocket",
+    "sourceUrl": "procedural://tools/env/build_weapons.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_weapons.py on 2026-12-27; zero brand marks",
+    "modifications": "Original unbranded fin-stabilized high-explosive rocket projectile; 2172 tris; grip at origin, barrel +Z; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "weapons/rocket_launcher.glb",
+    "title": "Sacred Holes Weapon: rocket_launcher",
+    "sourceUrl": "procedural://tools/env/build_weapons.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_weapons.py on 2026-12-27; zero brand marks",
+    "modifications": "Original unbranded shoulder-fired anti-armor tube launcher with optical sight and venturi backblast; 2560 tris; grip at origin, barrel +Z; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "weapons/shotgun.glb",
+    "title": "Sacred Holes Weapon: shotgun",
+    "sourceUrl": "procedural://tools/env/build_weapons.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_weapons.py on 2026-12-27; zero brand marks",
+    "modifications": "Original unbranded tactical 12-gauge pump-action shotgun with swept stock, side saddle and heat shield; 2516 tris; grip at origin, barrel +Z; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "weapons/smg.glb",
+    "title": "Sacred Holes Weapon: smg",
+    "sourceUrl": "procedural://tools/env/build_weapons.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_weapons.py on 2026-12-27; zero brand marks",
+    "modifications": "Original unbranded tactical 9mm SMG with curved mag, reflex optic, vented shroud and telescoping stock; 2976 tris; grip at origin, barrel +Z; Meshopt + 512px KTX2"
+  }
+]

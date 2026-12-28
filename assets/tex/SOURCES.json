@@ -1,0 +1,1362 @@
+[
+  {
+    "file": "tex/asphalt_col.ktx2",
+    "title": "Clean Asphalt",
+    "sourceUrl": "https://polyhaven.com/a/clean_asphalt",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clean_asphalt on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/asphalt_nrm.ktx2",
+    "title": "Clean Asphalt",
+    "sourceUrl": "https://polyhaven.com/a/clean_asphalt",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clean_asphalt on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/asphalt_orm.ktx2",
+    "title": "Clean Asphalt",
+    "sourceUrl": "https://polyhaven.com/a/clean_asphalt",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clean_asphalt on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/sidewalk_col.ktx2",
+    "title": "Concrete Pavement 02",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavement_02",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavement_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/sidewalk_nrm.ktx2",
+    "title": "Concrete Pavement 02",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavement_02",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavement_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/sidewalk_orm.ktx2",
+    "title": "Concrete Pavement 02",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavement_02",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavement_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/plaster_col.ktx2",
+    "title": "Beige Wall 001",
+    "sourceUrl": "https://polyhaven.com/a/beige_wall_001",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/beige_wall_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/plaster_nrm.ktx2",
+    "title": "Beige Wall 001",
+    "sourceUrl": "https://polyhaven.com/a/beige_wall_001",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/beige_wall_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/plaster_orm.ktx2",
+    "title": "Beige Wall 001",
+    "sourceUrl": "https://polyhaven.com/a/beige_wall_001",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/beige_wall_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/brick_dark_col.ktx2",
+    "title": "Brick Wall 10",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_10",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brick_wall_10 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/brick_dark_nrm.ktx2",
+    "title": "Brick Wall 10",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_10",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brick_wall_10 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/brick_dark_orm.ktx2",
+    "title": "Brick Wall 10",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_10",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brick_wall_10 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/brick_white_col.ktx2",
+    "title": "Whitewashed Brick",
+    "sourceUrl": "https://polyhaven.com/a/whitewashed_brick",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/whitewashed_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/brick_white_nrm.ktx2",
+    "title": "Whitewashed Brick",
+    "sourceUrl": "https://polyhaven.com/a/whitewashed_brick",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/whitewashed_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/brick_white_orm.ktx2",
+    "title": "Whitewashed Brick",
+    "sourceUrl": "https://polyhaven.com/a/whitewashed_brick",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/whitewashed_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/concrete_worn_col.ktx2",
+    "title": "Concrete Floor Worn 001",
+    "sourceUrl": "https://polyhaven.com/a/concrete_floor_worn_001",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_floor_worn_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/concrete_worn_nrm.ktx2",
+    "title": "Concrete Floor Worn 001",
+    "sourceUrl": "https://polyhaven.com/a/concrete_floor_worn_001",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_floor_worn_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/concrete_worn_orm.ktx2",
+    "title": "Concrete Floor Worn 001",
+    "sourceUrl": "https://polyhaven.com/a/concrete_floor_worn_001",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_floor_worn_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/granite_col.ktx2",
+    "title": "Granite Tile 04",
+    "sourceUrl": "https://polyhaven.com/a/granite_tile_04",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/granite_tile_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/granite_nrm.ktx2",
+    "title": "Granite Tile 04",
+    "sourceUrl": "https://polyhaven.com/a/granite_tile_04",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/granite_tile_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/granite_orm.ktx2",
+    "title": "Granite Tile 04",
+    "sourceUrl": "https://polyhaven.com/a/granite_tile_04",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/granite_tile_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/marble_col.ktx2",
+    "title": "Marble 01",
+    "sourceUrl": "https://polyhaven.com/a/marble_01",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/marble_01 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/marble_nrm.ktx2",
+    "title": "Marble 01",
+    "sourceUrl": "https://polyhaven.com/a/marble_01",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/marble_01 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/marble_orm.ktx2",
+    "title": "Marble 01",
+    "sourceUrl": "https://polyhaven.com/a/marble_01",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/marble_01 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/roof_gravel_col.ktx2",
+    "title": "Gravel Floor 02",
+    "sourceUrl": "https://polyhaven.com/a/gravel_floor_02",
+    "author": "Jenelle van Heerden, Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/gravel_floor_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/roof_gravel_nrm.ktx2",
+    "title": "Gravel Floor 02",
+    "sourceUrl": "https://polyhaven.com/a/gravel_floor_02",
+    "author": "Jenelle van Heerden, Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/gravel_floor_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/roof_gravel_orm.ktx2",
+    "title": "Gravel Floor 02",
+    "sourceUrl": "https://polyhaven.com/a/gravel_floor_02",
+    "author": "Jenelle van Heerden, Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/gravel_floor_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/roof_tiles_col.ktx2",
+    "title": "Clay Roof Tiles 02",
+    "sourceUrl": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clay_roof_tiles_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/roof_tiles_nrm.ktx2",
+    "title": "Clay Roof Tiles 02",
+    "sourceUrl": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clay_roof_tiles_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/roof_tiles_orm.ktx2",
+    "title": "Clay Roof Tiles 02",
+    "sourceUrl": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clay_roof_tiles_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/dirt_col.ktx2",
+    "title": "Brown Mud Dry",
+    "sourceUrl": "https://polyhaven.com/a/brown_mud_dry",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brown_mud_dry on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/dirt_nrm.ktx2",
+    "title": "Brown Mud Dry",
+    "sourceUrl": "https://polyhaven.com/a/brown_mud_dry",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brown_mud_dry on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/dirt_orm.ktx2",
+    "title": "Brown Mud Dry",
+    "sourceUrl": "https://polyhaven.com/a/brown_mud_dry",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brown_mud_dry on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/wood_planks_col.ktx2",
+    "title": "Brown Planks 03",
+    "sourceUrl": "https://polyhaven.com/a/brown_planks_03",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brown_planks_03 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/wood_planks_nrm.ktx2",
+    "title": "Brown Planks 03",
+    "sourceUrl": "https://polyhaven.com/a/brown_planks_03",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brown_planks_03 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/wood_planks_orm.ktx2",
+    "title": "Brown Planks 03",
+    "sourceUrl": "https://polyhaven.com/a/brown_planks_03",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brown_planks_03 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/bark_col.ktx2",
+    "title": "Bark Brown 02",
+    "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/bark_brown_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/bark_nrm.ktx2",
+    "title": "Bark Brown 02",
+    "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/bark_brown_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/bark_orm.ktx2",
+    "title": "Bark Brown 02",
+    "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/bark_brown_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/paving_plaza_col.ktx2",
+    "title": "Concrete Pavers",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavers",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavers on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/paving_plaza_nrm.ktx2",
+    "title": "Concrete Pavers",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavers",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavers on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/paving_plaza_orm.ktx2",
+    "title": "Concrete Pavers",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavers",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavers on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/asphalt_worn_col.ktx2",
+    "title": "Asphalt 02",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/asphalt_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/asphalt_worn_nrm.ktx2",
+    "title": "Asphalt 02",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/asphalt_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/asphalt_worn_orm.ktx2",
+    "title": "Asphalt 02",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/asphalt_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/concrete_col.ktx2",
+    "title": "Concrete 046",
+    "sourceUrl": "https://ambientcg.com/view?id=Concrete046",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Concrete046 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/concrete_nrm.ktx2",
+    "title": "Concrete 046",
+    "sourceUrl": "https://ambientcg.com/view?id=Concrete046",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Concrete046 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/concrete_orm.ktx2",
+    "title": "Concrete 046",
+    "sourceUrl": "https://ambientcg.com/view?id=Concrete046",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Concrete046 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/brick_red_col.ktx2",
+    "title": "Brick Wall 001",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brick_wall_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/brick_red_nrm.ktx2",
+    "title": "Brick Wall 001",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brick_wall_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/brick_red_orm.ktx2",
+    "title": "Brick Wall 001",
+    "sourceUrl": "https://polyhaven.com/a/brick_wall_001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/brick_wall_001 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/stone_col.ktx2",
+    "title": "Sandstone Blocks 04",
+    "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_04",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/sandstone_blocks_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/stone_nrm.ktx2",
+    "title": "Sandstone Blocks 04",
+    "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_04",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/sandstone_blocks_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/stone_orm.ktx2",
+    "title": "Sandstone Blocks 04",
+    "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_04",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/sandstone_blocks_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/metal_painted_col.ktx2",
+    "title": "Blue Metal Plate",
+    "sourceUrl": "https://polyhaven.com/a/blue_metal_plate",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/blue_metal_plate on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/metal_painted_nrm.ktx2",
+    "title": "Blue Metal Plate",
+    "sourceUrl": "https://polyhaven.com/a/blue_metal_plate",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/blue_metal_plate on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/metal_painted_orm.ktx2",
+    "title": "Blue Metal Plate",
+    "sourceUrl": "https://polyhaven.com/a/blue_metal_plate",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/blue_metal_plate on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/sand_col.ktx2",
+    "title": "Ground 093 C",
+    "sourceUrl": "https://ambientcg.com/view?id=Ground093C",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Ground093C on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/sand_nrm.ktx2",
+    "title": "Ground 093 C",
+    "sourceUrl": "https://ambientcg.com/view?id=Ground093C",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Ground093C on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/sand_orm.ktx2",
+    "title": "Ground 093 C",
+    "sourceUrl": "https://ambientcg.com/view?id=Ground093C",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Ground093C on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/grass_col.ktx2",
+    "title": "Grass 005",
+    "sourceUrl": "https://ambientcg.com/view?id=Grass005",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Grass005 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/grass_nrm.ktx2",
+    "title": "Grass 005",
+    "sourceUrl": "https://ambientcg.com/view?id=Grass005",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Grass005 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/grass_orm.ktx2",
+    "title": "Grass 005",
+    "sourceUrl": "https://ambientcg.com/view?id=Grass005",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Grass005 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/metal_corrugated_col.ktx2",
+    "title": "Corrugated Iron 02",
+    "sourceUrl": "https://polyhaven.com/a/corrugated_iron_02",
+    "author": "Jenelle van Heerden, Sergej Majboroda",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/corrugated_iron_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/metal_corrugated_nrm.ktx2",
+    "title": "Corrugated Iron 02",
+    "sourceUrl": "https://polyhaven.com/a/corrugated_iron_02",
+    "author": "Jenelle van Heerden, Sergej Majboroda",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/corrugated_iron_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/metal_corrugated_orm.ktx2",
+    "title": "Corrugated Iron 02",
+    "sourceUrl": "https://polyhaven.com/a/corrugated_iron_02",
+    "author": "Jenelle van Heerden, Sergej Majboroda",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/corrugated_iron_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/tiles_ceramic_col.ktx2",
+    "title": "Tiles 139",
+    "sourceUrl": "https://ambientcg.com/view?id=Tiles139",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Tiles139 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "Resized/normalized to 1024x1024 8-bit sRGB, encoded KTX2 ETC1S q=175 with mipmaps"
+  },
+  {
+    "file": "tex/tiles_ceramic_nrm.ktx2",
+    "title": "Tiles 139",
+    "sourceUrl": "https://ambientcg.com/view?id=Tiles139",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Tiles139 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "OpenGL (+Y) normal map at 1024x1024 linear, encoded KTX2 ETC1S q=255 with normalized mipmaps"
+  },
+  {
+    "file": "tex/tiles_ceramic_orm.ktx2",
+    "title": "Tiles 139",
+    "sourceUrl": "https://ambientcg.com/view?id=Tiles139",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Tiles139 on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "Packed AO/Roughness/Metalness (R/G/B) at 1024x1024 linear, encoded KTX2 ETC1S q=140 with mipmaps"
+  },
+  {
+    "file": "tex/decal_cracks.ktx2",
+    "title": "Procedural Road & Concrete Cracks Decal",
+    "sourceUrl": "procedural://tools/env/build_special_textures.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Generated locally by build_special_textures.py on 2026-12-27",
+    "modifications": "1024x1024 RGBA branching crack network with dust halo, encoded KTX2 ETC1S sRGB with mipmaps"
+  },
+  {
+    "file": "tex/decal_grime.ktx2",
+    "title": "Procedural Rain-Runoff Grime Streaks Decal",
+    "sourceUrl": "procedural://tools/env/build_special_textures.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Generated locally by build_special_textures.py on 2026-12-27",
+    "modifications": "1024x1024 RGBA vertical soot/damp runoff streaks, encoded KTX2 ETC1S sRGB with mipmaps"
+  },
+  {
+    "file": "tex/noise_rgba.ktx2",
+    "title": "Procedural 4-Channel Tileable Noise Pack",
+    "sourceUrl": "procedural://tools/env/build_special_textures.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Generated locally by build_special_textures.py on 2026-12-27",
+    "modifications": "512x512 RGBA linear KTX2 (UASTC+zstd) with mipmaps: R=Perlin fBM, G=Worley F1, B=White, A=High-pass Blue-ish"
+  },
+  {
+    "file": "tex/water_nrm.ktx2",
+    "title": "Procedural Tileable Ocean Wave Normal Map",
+    "sourceUrl": "procedural://tools/env/build_special_textures.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Generated locally by build_special_textures.py on 2026-12-27",
+    "modifications": "1024x1024 FFT directional wave spectrum normal map (+Y OpenGL), encoded KTX2 ETC1S q=255 linear with normalized mipmaps"
+  },
+  {
+    "file": "tex/brick_city_col.ktx2",
+    "title": "Red Brick",
+    "sourceUrl": "https://polyhaven.com/a/red_brick",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/red_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Colour evened to a neutral grey so the shader sets each building's colour; 1024x1024, KTX2 ETC1S with mipmaps; ORM blue holds a mortar mask"
+  },
+  {
+    "file": "tex/brick_city_nrm.ktx2",
+    "title": "Red Brick",
+    "sourceUrl": "https://polyhaven.com/a/red_brick",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/red_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Colour evened to a neutral grey so the shader sets each building's colour; 1024x1024, KTX2 ETC1S with mipmaps; ORM blue holds a mortar mask"
+  },
+  {
+    "file": "tex/brick_city_orm.ktx2",
+    "title": "Red Brick",
+    "sourceUrl": "https://polyhaven.com/a/red_brick",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/red_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Colour evened to a neutral grey so the shader sets each building's colour; 1024x1024, KTX2 ETC1S with mipmaps; ORM blue holds a mortar mask"
+  },
+  {
+    "file": "tex/stucco_col.ktx2",
+    "title": "White Stucco",
+    "sourceUrl": "https://polyhaven.com/a/white_stucco",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/white_stucco on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Colour evened to a neutral grey so the shader sets each building's colour; 1024x1024, KTX2 ETC1S with mipmaps"
+  },
+  {
+    "file": "tex/stucco_nrm.ktx2",
+    "title": "White Stucco",
+    "sourceUrl": "https://polyhaven.com/a/white_stucco",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/white_stucco on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Colour evened to a neutral grey so the shader sets each building's colour; 1024x1024, KTX2 ETC1S with mipmaps"
+  },
+  {
+    "file": "tex/stucco_orm.ktx2",
+    "title": "White Stucco",
+    "sourceUrl": "https://polyhaven.com/a/white_stucco",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/white_stucco on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Colour evened to a neutral grey so the shader sets each building's colour; 1024x1024, KTX2 ETC1S with mipmaps"
+  },
+  {
+    "file": "tex/foliage.ktx2",
+    "title": "LeafSet005",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet005",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Single leaves cut out and arranged into twigs by tools/env/build_city_visuals.py; palm fronds in the same atlas are drawn by the script"
+  },
+  {
+    "file": "tex/foliage.ktx2",
+    "title": "LeafSet014",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet014",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Single leaves cut out and arranged into twigs by tools/env/build_city_visuals.py; palm fronds in the same atlas are drawn by the script"
+  },
+  {
+    "file": "tex/foliage.ktx2",
+    "title": "LeafSet022",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet022",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Single leaves cut out and arranged into twigs by tools/env/build_city_visuals.py; palm fronds in the same atlas are drawn by the script"
+  },
+  {
+    "file": "tex/foliage.ktx2",
+    "title": "LeafSet024",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet024",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Single leaves cut out and arranged into twigs by tools/env/build_city_visuals.py; palm fronds in the same atlas are drawn by the script"
+  },
+  {
+    "file": "tex/street_decals.ktx2",
+    "title": "ManholeCover004",
+    "sourceUrl": "https://ambientcg.com/view?id=ManholeCover004",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Cropped into the street decal atlas; the waffle cover, grate, stains, cracks and patch are drawn by tools/env/build_city_visuals.py"
+  },
+  {
+    "file": "tex/street_decals.ktx2",
+    "title": "LeafSet014",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet014",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Cropped into the street decal atlas; the waffle cover, grate, stains, cracks and patch are drawn by tools/env/build_city_visuals.py"
+  },
+  {
+    "file": "tex/street_decals.ktx2",
+    "title": "LeafSet022",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet022",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Cropped into the street decal atlas; the waffle cover, grate, stains, cracks and patch are drawn by tools/env/build_city_visuals.py"
+  },
+  {
+    "file": "hd/asphalt_col.ktx2",
+    "title": "Clean Asphalt",
+    "sourceUrl": "https://polyhaven.com/a/clean_asphalt",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clean_asphalt on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 colour with surface height in alpha, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/asphalt_nrm.ktx2",
+    "title": "Clean Asphalt",
+    "sourceUrl": "https://polyhaven.com/a/clean_asphalt",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clean_asphalt on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 OpenGL normal map, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/asphalt_worn_col.ktx2",
+    "title": "Asphalt 02",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/asphalt_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 colour with surface height in alpha, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/asphalt_worn_nrm.ktx2",
+    "title": "Asphalt 02",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/asphalt_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 OpenGL normal map, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/sidewalk_col.ktx2",
+    "title": "Concrete Pavement 02",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavement_02",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavement_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 colour with surface height in alpha, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/sidewalk_nrm.ktx2",
+    "title": "Concrete Pavement 02",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavement_02",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavement_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 OpenGL normal map, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/brick_city_col.ktx2",
+    "title": "Red Brick",
+    "sourceUrl": "https://polyhaven.com/a/red_brick",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/red_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 colour with surface height in alpha, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/brick_city_nrm.ktx2",
+    "title": "Red Brick",
+    "sourceUrl": "https://polyhaven.com/a/red_brick",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/red_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 OpenGL normal map, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/stucco_col.ktx2",
+    "title": "White Stucco",
+    "sourceUrl": "https://polyhaven.com/a/white_stucco",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/white_stucco on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 colour with surface height in alpha, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/stucco_nrm.ktx2",
+    "title": "White Stucco",
+    "sourceUrl": "https://polyhaven.com/a/white_stucco",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/white_stucco on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x4096 OpenGL normal map, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/sand_col.ktx2",
+    "title": "Ground 093 C",
+    "sourceUrl": "https://ambientcg.com/view?id=Ground093C",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Ground093C on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "4096x4096 colour with surface height in alpha, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/sand_nrm.ktx2",
+    "title": "Ground 093 C",
+    "sourceUrl": "https://ambientcg.com/view?id=Ground093C",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified via https://ambientcg.com/api/v2/full_json?id=Ground093C on 2026-12-27 (ambientCG CC0 1.0)",
+    "modifications": "4096x4096 OpenGL normal map, KTX2 ETC1S; Ultra only (tools/env/build_hd.py)"
+  },
+  {
+    "file": "hd/foliage.ktx2",
+    "title": "LeafSet005",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet005",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Same atlas as tex/foliage.ktx2 at 4096x2048; Ultra only"
+  },
+  {
+    "file": "hd/foliage.ktx2",
+    "title": "LeafSet014",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet014",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Same atlas as tex/foliage.ktx2 at 4096x2048; Ultra only"
+  },
+  {
+    "file": "hd/foliage.ktx2",
+    "title": "LeafSet022",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet022",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Same atlas as tex/foliage.ktx2 at 4096x2048; Ultra only"
+  },
+  {
+    "file": "hd/foliage.ktx2",
+    "title": "LeafSet024",
+    "sourceUrl": "https://ambientcg.com/view?id=LeafSet024",
+    "author": "Lennart Demes (ambientCG)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "verified": "verified on the asset page on 2026-12-27 (CC0)",
+    "modifications": "Same atlas as tex/foliage.ktx2 at 4096x2048; Ultra only"
+  },
+  {
+    "file": "tex/ashlar_col.ktx2",
+    "title": "Sandstone Blocks 04",
+    "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_04",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/sandstone_blocks_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Joints and colour evened for the cathedral and stone fronts; 1024x1024 colour, normal and ORM, KTX2 ETC1S (tools/env/build_ashlar.py)"
+  },
+  {
+    "file": "tex/ashlar_nrm.ktx2",
+    "title": "Sandstone Blocks 04",
+    "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_04",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/sandstone_blocks_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Joints and colour evened for the cathedral and stone fronts; 1024x1024 colour, normal and ORM, KTX2 ETC1S (tools/env/build_ashlar.py)"
+  },
+  {
+    "file": "tex/ashlar_orm.ktx2",
+    "title": "Sandstone Blocks 04",
+    "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_04",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/sandstone_blocks_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Joints and colour evened for the cathedral and stone fronts; 1024x1024 colour, normal and ORM, KTX2 ETC1S (tools/env/build_ashlar.py)"
+  },
+  {
+    "file": "tex/fabric.ktx2",
+    "title": "Denim Fabric 04",
+    "sourceUrl": "https://polyhaven.com/a/denim_fabric_04",
+    "author": "colormass, Rico Cilliers",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/denim_fabric_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Weave normal and shade for close-ups of clothes, KTX2 (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "tex/rooms.ktx2",
+    "title": "Decor Shop",
+    "sourceUrl": "https://polyhaven.com/a/decor_shop",
+    "author": "Sergej Majboroda",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/decor_shop on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Panorama cropped to the view through a window, in the room atlas for shops and flats, KTX2"
+  },
+  {
+    "file": "tex/rooms.ktx2",
+    "title": "Witsand Woolshop",
+    "sourceUrl": "https://polyhaven.com/a/witsand_woolshop",
+    "author": "Jenelle van Heerden",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/witsand_woolshop on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Panorama cropped to the view through a window, in the room atlas for shops and flats, KTX2"
+  },
+  {
+    "file": "tex/rooms.ktx2",
+    "title": "Gear Store",
+    "sourceUrl": "https://polyhaven.com/a/gear_store",
+    "author": "Dimitrios Savva, Jarod Guest",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/gear_store on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Panorama cropped to the view through a window, in the room atlas for shops and flats, KTX2"
+  },
+  {
+    "file": "tex/rooms.ktx2",
+    "title": "Warm Restaurant",
+    "sourceUrl": "https://polyhaven.com/a/warm_restaurant",
+    "author": "Greg Zaal, Jarod Guest",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/warm_restaurant on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Panorama cropped to the view through a window, in the room atlas for shops and flats, KTX2"
+  },
+  {
+    "file": "tex/rooms.ktx2",
+    "title": "Gym 01",
+    "sourceUrl": "https://polyhaven.com/a/gym_01",
+    "author": "Sergej Majboroda",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/gym_01 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Panorama cropped to the view through a window, in the room atlas for shops and flats, KTX2"
+  },
+  {
+    "file": "tex/rooms.ktx2",
+    "title": "Comfy Café",
+    "sourceUrl": "https://polyhaven.com/a/comfy_cafe",
+    "author": "Sergej Majboroda",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/comfy_cafe on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Panorama cropped to the view through a window, in the room atlas for shops and flats, KTX2"
+  },
+  {
+    "file": "tex/rooms.ktx2",
+    "title": "Hotel Room",
+    "sourceUrl": "https://polyhaven.com/a/hotel_room",
+    "author": "Greg Zaal",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/hotel_room on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Panorama cropped to the view through a window, in the room atlas for shops and flats, KTX2"
+  },
+  {
+    "file": "tex/rooms.ktx2",
+    "title": "Reading Room",
+    "sourceUrl": "https://polyhaven.com/a/reading_room",
+    "author": "Greg Zaal",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/reading_room on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Panorama cropped to the view through a window, in the room atlas for shops and flats, KTX2"
+  },
+  {
+    "file": "sharp/ashlar_col.ktx2",
+    "title": "Sandstone Blocks 04",
+    "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_04",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/sandstone_blocks_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/ashlar_nrm.ktx2",
+    "title": "Sandstone Blocks 04",
+    "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_04",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/sandstone_blocks_04 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/asphalt_col.ktx2",
+    "title": "Clean Asphalt",
+    "sourceUrl": "https://polyhaven.com/a/clean_asphalt",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clean_asphalt on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/asphalt_nrm.ktx2",
+    "title": "Clean Asphalt",
+    "sourceUrl": "https://polyhaven.com/a/clean_asphalt",
+    "author": "Dimitrios Savva",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/clean_asphalt on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/asphalt_worn_col.ktx2",
+    "title": "Asphalt 02",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/asphalt_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/asphalt_worn_nrm.ktx2",
+    "title": "Asphalt 02",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_02",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/asphalt_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/brick_city_col.ktx2",
+    "title": "Red Brick",
+    "sourceUrl": "https://polyhaven.com/a/red_brick",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/red_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/brick_city_nrm.ktx2",
+    "title": "Red Brick",
+    "sourceUrl": "https://polyhaven.com/a/red_brick",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/red_brick on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/sidewalk_col.ktx2",
+    "title": "Concrete Pavement 02",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavement_02",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavement_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/sidewalk_nrm.ktx2",
+    "title": "Concrete Pavement 02",
+    "sourceUrl": "https://polyhaven.com/a/concrete_pavement_02",
+    "author": "Charlotte Baglioni",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_pavement_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/stucco_col.ktx2",
+    "title": "White Stucco",
+    "sourceUrl": "https://polyhaven.com/a/white_stucco",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/white_stucco on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "sharp/stucco_nrm.ktx2",
+    "title": "White Stucco",
+    "sourceUrl": "https://polyhaven.com/a/white_stucco",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/white_stucco on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "2048x2048 version of the texture of the same name, KTX2; High and Ultra (tools/env/build_sharp.py)"
+  },
+  {
+    "file": "tex/church_floor_col.ktx2",
+    "title": "Church floor",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "colour, 4 m per tile; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/church_floor_nrm.ktx2",
+    "title": "Church floor",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "normal map; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/church_floor_orm.ktx2",
+    "title": "Church floor",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "occlusion from the height map, roughness; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/fire.ktx2",
+    "title": "Fire flipbook",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "64 frames; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/ember.ktx2",
+    "title": "Ember",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "sprite; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/ripple.ktx2",
+    "title": "Rain ripples",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "16 frame normal map; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/neon_atlas.ktx2",
+    "title": "Neon sign atlas",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "lettering from Anton and Noto Sans CJK (SIL OFL 1.1) and DejaVu Sans, drawn as pictures; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/glass_rose.ktx2",
+    "title": "Rose window",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "stained glass; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/glass_lancet_knight.ktx2",
+    "title": "Lancet window, knight",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "stained glass; converted (tools/env/build_kit.py)"
+  },
+  {
+    "file": "tex/glass_lancet_belltower.ktx2",
+    "title": "Lancet window, bell tower",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "stained glass; converted (tools/env/build_kit.py)"
+  }
+]

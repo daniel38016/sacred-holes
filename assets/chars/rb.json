@@ -1,0 +1,294 @@
+{
+  "avatars": [
+    {
+      "id": "rb_hero",
+      "file": "rb_hero.glb",
+      "lod1": "rb_hero_lod1.glb",
+      "height": 1.8069,
+      "hipHeight": 0.8961,
+      "gender": "male",
+      "role": "hero",
+      "source": "Assets/Avatars/Adults/Male_Adult_12"
+    },
+    {
+      "id": "rb_cop_1",
+      "file": "rb_cop_1.glb",
+      "lod1": "rb_cop_1_lod1.glb",
+      "height": 1.8564,
+      "hipHeight": 0.8975,
+      "gender": "male",
+      "role": "police",
+      "source": "Assets/Avatars/Professions/Police_Male_03"
+    },
+    {
+      "id": "rb_cop_2",
+      "file": "rb_cop_2.glb",
+      "lod1": "rb_cop_2_lod1.glb",
+      "height": 1.8115,
+      "hipHeight": 0.8958,
+      "gender": "male",
+      "role": "police",
+      "source": "Assets/Avatars/Professions/Police_Male_06"
+    },
+    {
+      "id": "rb_ped_01",
+      "file": "rb_ped_01.glb",
+      "lod1": "rb_ped_01_lod1.glb",
+      "height": 1.7404,
+      "hipHeight": 0.9238,
+      "gender": "female",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Professions/Business_Female_01"
+    },
+    {
+      "id": "rb_ped_02",
+      "file": "rb_ped_02.glb",
+      "lod1": "rb_ped_02_lod1.glb",
+      "height": 1.7288,
+      "hipHeight": 0.9231,
+      "gender": "female",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Professions/Business_Female_02"
+    },
+    {
+      "id": "rb_ped_03",
+      "file": "rb_ped_03.glb",
+      "lod1": "rb_ped_03_lod1.glb",
+      "height": 1.7659,
+      "hipHeight": 0.927,
+      "gender": "female",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Adults/Female_Adult_04"
+    },
+    {
+      "id": "rb_ped_04",
+      "file": "rb_ped_04.glb",
+      "lod1": "rb_ped_04_lod1.glb",
+      "height": 1.7364,
+      "hipHeight": 0.9237,
+      "gender": "female",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Adults/Female_Adult_11"
+    },
+    {
+      "id": "rb_ped_05",
+      "file": "rb_ped_05.glb",
+      "lod1": "rb_ped_05_lod1.glb",
+      "height": 1.751,
+      "hipHeight": 0.9234,
+      "gender": "female",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Adults/Female_Adult_17"
+    },
+    {
+      "id": "rb_ped_06",
+      "file": "rb_ped_06.glb",
+      "lod1": "rb_ped_06_lod1.glb",
+      "height": 1.8009,
+      "hipHeight": 0.8961,
+      "gender": "male",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Professions/Business_Male_04"
+    },
+    {
+      "id": "rb_ped_07",
+      "file": "rb_ped_07.glb",
+      "lod1": "rb_ped_07_lod1.glb",
+      "height": 1.8018,
+      "hipHeight": 0.8961,
+      "gender": "male",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Professions/Business_Male_05"
+    },
+    {
+      "id": "rb_ped_08",
+      "file": "rb_ped_08.glb",
+      "lod1": "rb_ped_08_lod1.glb",
+      "height": 1.8686,
+      "hipHeight": 0.8959,
+      "gender": "male",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Adults/Male_Adult_04"
+    },
+    {
+      "id": "rb_ped_09",
+      "file": "rb_ped_09.glb",
+      "lod1": "rb_ped_09_lod1.glb",
+      "height": 1.8313,
+      "hipHeight": 0.896,
+      "gender": "male",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Adults/Male_Adult_06"
+    },
+    {
+      "id": "rb_ped_10",
+      "file": "rb_ped_10.glb",
+      "lod1": "rb_ped_10_lod1.glb",
+      "height": 1.8388,
+      "hipHeight": 0.8961,
+      "gender": "male",
+      "role": "pedestrian",
+      "source": "Assets/Avatars/Professions/Construction_Male_07"
+    }
+  ],
+  "clips": {
+    "idle": {
+      "duration": 2.7333,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "rocketbox:m_idle_breathe_01"
+    },
+    "idle_b": {
+      "duration": 3.1333,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "rocketbox:m_idle_neutral_01"
+    },
+    "idle_f": {
+      "duration": 2.6667,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "rocketbox:f_idle_breathe_01"
+    },
+    "walk": {
+      "duration": 1.0667,
+      "loop": true,
+      "groundSpeed": 1.402,
+      "source": "rocketbox:m_walk_neutral"
+    },
+    "walk_f": {
+      "duration": 1.2333,
+      "loop": true,
+      "groundSpeed": 1.295,
+      "source": "rocketbox:f_walk_neutral"
+    },
+    "run": {
+      "duration": 0.6333,
+      "loop": true,
+      "groundSpeed": 3.722,
+      "source": "rocketbox:m_run_neutral"
+    },
+    "sprint": {
+      "duration": 0.5333,
+      "loop": true,
+      "groundSpeed": 5.911,
+      "source": "rocketbox:m_run_fast_02"
+    },
+    "talk": {
+      "duration": 3,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "rocketbox:m_gestic_talk_neutral_01"
+    },
+    "phone": {
+      "duration": 3,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "rocketbox:m_cell_phone_talk_01"
+    },
+    "jump": {
+      "duration": 2.5,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "quaternius:UAL1:Jump_Loop"
+    },
+    "reload_pistol": {
+      "duration": 1.6667,
+      "loop": false,
+      "groundSpeed": 0,
+      "source": "quaternius:UAL1:Pistol_Reload"
+    },
+    "hit": {
+      "duration": 0.3333,
+      "loop": false,
+      "groundSpeed": 0,
+      "source": "quaternius:UAL1:Hit_Chest"
+    },
+    "death": {
+      "duration": 2.4,
+      "loop": false,
+      "groundSpeed": 0,
+      "source": "quaternius:UAL1:Death01"
+    },
+    "aim_pistol": {
+      "duration": 1.5667,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "authored:ik_aim_pistol"
+    },
+    "shoot_pistol": {
+      "duration": 0.3,
+      "loop": false,
+      "groundSpeed": 0,
+      "source": "authored:ik_shoot_pistol"
+    },
+    "aim_rifle": {
+      "duration": 1.5667,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "authored:ik_aim_rifle"
+    },
+    "shoot_rifle": {
+      "duration": 0.3333,
+      "loop": false,
+      "groundSpeed": 0,
+      "source": "authored:ik_shoot_rifle"
+    },
+    "reload_rifle": {
+      "duration": 1.7667,
+      "loop": false,
+      "groundSpeed": 0,
+      "source": "authored:ik_reload_rifle"
+    },
+    "drive": {
+      "duration": 1.6667,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "quaternius:UAL1:Driving_Loop+ik_wheel"
+    },
+    "enter_car": {
+      "duration": 1.3667,
+      "loop": false,
+      "groundSpeed": 0,
+      "source": "authored:ik_enter_car"
+    },
+    "exit_car": {
+      "duration": 1.2333,
+      "loop": false,
+      "groundSpeed": 0,
+      "source": "authored:ik_exit_car"
+    },
+    "hands_up": {
+      "duration": 1.9667,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "authored:ik_hands_up"
+    },
+    "arrested": {
+      "duration": 1.9667,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "authored:ik_arrested"
+    },
+    "cower": {
+      "duration": 1.5667,
+      "loop": true,
+      "groundSpeed": 0,
+      "source": "rocketbox:m_crouch_idle+ik_cower"
+    }
+  },
+  "socket": {
+    "bone": "Bip01_R_Hand",
+    "position": [
+      0.0304,
+      0.023,
+      -0.0055
+    ],
+    "quaternion": [
+      0.55979,
+      0.44072,
+      0.54278,
+      0.44474
+    ]
+  }
+}

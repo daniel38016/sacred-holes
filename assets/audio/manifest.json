@@ -1,0 +1,731 @@
+{
+  "version": 1,
+  "sampleRate": 44100,
+  "engines": {
+    "presets": {
+      "sport": {
+        "cylinders": 8,
+        "bands": [
+          {
+            "rpm": 1400,
+            "on": {
+              "file": "engines/sport_1400_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.748571,
+              "bytes": 12591
+            },
+            "off": {
+              "file": "engines/sport_1400_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.748571,
+              "bytes": 12602
+            }
+          },
+          {
+            "rpm": 2800,
+            "on": {
+              "file": "engines/sport_2800_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.748571,
+              "bytes": 12661
+            },
+            "off": {
+              "file": "engines/sport_2800_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.748571,
+              "bytes": 12662
+            }
+          },
+          {
+            "rpm": 4800,
+            "on": {
+              "file": "engines/sport_4800_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.77,
+              "bytes": 12727
+            },
+            "off": {
+              "file": "engines/sport_4800_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.77,
+              "bytes": 12671
+            }
+          },
+          {
+            "rpm": 7200,
+            "on": {
+              "file": "engines/sport_7200_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.77,
+              "bytes": 12746
+            },
+            "off": {
+              "file": "engines/sport_7200_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.77,
+              "bytes": 12767
+            }
+          }
+        ],
+        "whine": {
+          "file": "engines/sport_whine.m4a",
+          "refRpm": 4000.0,
+          "loopStart": 0.12,
+          "loopEnd": 1.72,
+          "bytes": 12467
+        }
+      },
+      "muscle": {
+        "cylinders": 8,
+        "bands": [
+          {
+            "rpm": 900,
+            "on": {
+              "file": "engines/muscle_900_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.72,
+              "bytes": 12533
+            },
+            "off": {
+              "file": "engines/muscle_900_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.72,
+              "bytes": 12478
+            }
+          },
+          {
+            "rpm": 2000,
+            "on": {
+              "file": "engines/muscle_2000_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.8,
+              "bytes": 12945
+            },
+            "off": {
+              "file": "engines/muscle_2000_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.8,
+              "bytes": 12946
+            }
+          },
+          {
+            "rpm": 3600,
+            "on": {
+              "file": "engines/muscle_3600_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.786667,
+              "bytes": 12977
+            },
+            "off": {
+              "file": "engines/muscle_3600_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.786667,
+              "bytes": 12895
+            }
+          },
+          {
+            "rpm": 5400,
+            "on": {
+              "file": "engines/muscle_5400_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.764444,
+              "bytes": 12708
+            },
+            "off": {
+              "file": "engines/muscle_5400_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.764444,
+              "bytes": 12659
+            }
+          }
+        ],
+        "whine": {
+          "file": "engines/muscle_whine.m4a",
+          "refRpm": 3500.0,
+          "loopStart": 0.12,
+          "loopEnd": 1.72,
+          "bytes": 12464
+        }
+      },
+      "sedan": {
+        "cylinders": 4,
+        "bands": [
+          {
+            "rpm": 1000,
+            "on": {
+              "file": "engines/sedan_1000_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.8,
+              "bytes": 12943
+            },
+            "off": {
+              "file": "engines/sedan_1000_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.8,
+              "bytes": 12968
+            }
+          },
+          {
+            "rpm": 2300,
+            "on": {
+              "file": "engines/sedan_2300_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.789569,
+              "bytes": 12840
+            },
+            "off": {
+              "file": "engines/sedan_2300_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.789569,
+              "bytes": 12921
+            }
+          },
+          {
+            "rpm": 4000,
+            "on": {
+              "file": "engines/sedan_4000_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.77,
+              "bytes": 12795
+            },
+            "off": {
+              "file": "engines/sedan_4000_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.77,
+              "bytes": 12824
+            }
+          },
+          {
+            "rpm": 5800,
+            "on": {
+              "file": "engines/sedan_5800_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.77517,
+              "bytes": 12799
+            },
+            "off": {
+              "file": "engines/sedan_5800_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.77517,
+              "bytes": 12813
+            }
+          }
+        ]
+      },
+      "suv": {
+        "cylinders": 6,
+        "bands": [
+          {
+            "rpm": 900,
+            "on": {
+              "file": "engines/suv_900_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.72,
+              "bytes": 12469
+            },
+            "off": {
+              "file": "engines/suv_900_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.72,
+              "bytes": 12550
+            }
+          },
+          {
+            "rpm": 1900,
+            "on": {
+              "file": "engines/suv_1900_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.762109,
+              "bytes": 12742
+            },
+            "off": {
+              "file": "engines/suv_1900_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.762109,
+              "bytes": 12831
+            }
+          },
+          {
+            "rpm": 3400,
+            "on": {
+              "file": "engines/suv_3400_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.778821,
+              "bytes": 12799
+            },
+            "off": {
+              "file": "engines/suv_3400_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.778821,
+              "bytes": 12724
+            }
+          },
+          {
+            "rpm": 5000,
+            "on": {
+              "file": "engines/suv_5000_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.776009,
+              "bytes": 12809
+            },
+            "off": {
+              "file": "engines/suv_5000_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.776009,
+              "bytes": 12723
+            }
+          }
+        ]
+      },
+      "police": {
+        "cylinders": 8,
+        "bands": [
+          {
+            "rpm": 1000,
+            "on": {
+              "file": "engines/police_1000_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.8,
+              "bytes": 12947
+            },
+            "off": {
+              "file": "engines/police_1000_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.8,
+              "bytes": 12993
+            }
+          },
+          {
+            "rpm": 2200,
+            "on": {
+              "file": "engines/police_2200_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.756372,
+              "bytes": 12666
+            },
+            "off": {
+              "file": "engines/police_2200_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.756372,
+              "bytes": 12581
+            }
+          },
+          {
+            "rpm": 3900,
+            "on": {
+              "file": "engines/police_3900_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.781542,
+              "bytes": 12798
+            },
+            "off": {
+              "file": "engines/police_3900_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.781542,
+              "bytes": 12729
+            }
+          },
+          {
+            "rpm": 5900,
+            "on": {
+              "file": "engines/police_5900_on.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.76746,
+              "bytes": 12681
+            },
+            "off": {
+              "file": "engines/police_5900_off.m4a",
+              "loopStart": 0.12,
+              "loopEnd": 1.76746,
+              "bytes": 12748
+            }
+          }
+        ],
+        "whine": {
+          "file": "engines/police_whine.m4a",
+          "refRpm": 3600.0,
+          "loopStart": 0.12,
+          "loopEnd": 1.72,
+          "bytes": 12444
+        }
+      }
+    },
+    "aux": {
+      "tire_roll_asphalt": {
+        "file": "engines/tire_roll_asphalt.m4a",
+        "loopStart": 0.12,
+        "loopEnd": 2.52,
+        "bytes": 20092
+      },
+      "tire_roll_wet": {
+        "file": "engines/tire_roll_wet.m4a",
+        "loopStart": 0.12,
+        "loopEnd": 2.52,
+        "bytes": 20120
+      },
+      "tire_roll_sand": {
+        "file": "engines/tire_roll_sand.m4a",
+        "loopStart": 0.12,
+        "loopEnd": 2.52,
+        "bytes": 20148
+      },
+      "tire_roll_grass": {
+        "file": "engines/tire_roll_grass.m4a",
+        "loopStart": 0.12,
+        "loopEnd": 2.52,
+        "bytes": 20090
+      },
+      "tire_squeal_asphalt": {
+        "file": "engines/tire_squeal_asphalt.m4a",
+        "loopStart": 0.12,
+        "loopEnd": 2.12,
+        "bytes": 17192
+      },
+      "tire_squeal_loose": {
+        "file": "engines/tire_squeal_loose.m4a",
+        "loopStart": 0.12,
+        "loopEnd": 2.12,
+        "bytes": 17347
+      },
+      "wind_rush": {
+        "file": "engines/wind_rush.m4a",
+        "loopStart": 0.12,
+        "loopEnd": 3.12,
+        "bytes": 24418
+      },
+      "siren_wail": {
+        "file": "engines/siren_wail.m4a",
+        "loopStart": 0.12,
+        "loopEnd": 4.12,
+        "bytes": 31520
+      }
+    }
+  },
+  "sfx": {
+    "pistol": {
+      "file": "sfx/pistol.m4a",
+      "duration": 0.9,
+      "bytes": 11769
+    },
+    "smg": {
+      "file": "sfx/smg.m4a",
+      "duration": 0.58,
+      "bytes": 7778
+    },
+    "shotgun": {
+      "file": "sfx/shotgun.m4a",
+      "duration": 1.35,
+      "bytes": 17096
+    },
+    "rifle": {
+      "file": "sfx/rifle.m4a",
+      "duration": 1.08,
+      "bytes": 14606
+    },
+    "rocket_fire": {
+      "file": "sfx/rocket_fire.m4a",
+      "duration": 1.45,
+      "bytes": 18687
+    },
+    "explosion": {
+      "file": "sfx/explosion.m4a",
+      "duration": 2.4,
+      "bytes": 30621
+    },
+    "reload_pistol": {
+      "file": "sfx/reload_pistol.m4a",
+      "duration": 0.9,
+      "bytes": 8152
+    },
+    "reload_rifle": {
+      "file": "sfx/reload_rifle.m4a",
+      "duration": 1.12,
+      "bytes": 9109
+    },
+    "reload_shotgun": {
+      "file": "sfx/reload_shotgun.m4a",
+      "duration": 1.18,
+      "bytes": 9267
+    },
+    "dry_fire": {
+      "file": "sfx/dry_fire.m4a",
+      "duration": 0.11,
+      "bytes": 1907
+    },
+    "hit_marker": {
+      "file": "sfx/hit_marker.m4a",
+      "duration": 0.074989,
+      "bytes": 1846
+    },
+    "head_marker": {
+      "file": "sfx/head_marker.m4a",
+      "duration": 0.15,
+      "bytes": 2319
+    },
+    "impact_metal": {
+      "file": "sfx/impact_metal.m4a",
+      "duration": 0.42,
+      "bytes": 4623
+    },
+    "impact_concrete": {
+      "file": "sfx/impact_concrete.m4a",
+      "duration": 0.36,
+      "bytes": 3194
+    },
+    "impact_glass": {
+      "file": "sfx/impact_glass.m4a",
+      "duration": 0.45,
+      "bytes": 4099
+    },
+    "impact_flesh_soft": {
+      "file": "sfx/impact_flesh_soft.m4a",
+      "duration": 0.16,
+      "bytes": 2458
+    },
+    "whiz": {
+      "file": "sfx/whiz.m4a",
+      "duration": 0.3,
+      "bytes": 4285
+    },
+    "crash_light": {
+      "file": "sfx/crash_light.m4a",
+      "duration": 0.7,
+      "bytes": 9340
+    },
+    "crash_heavy": {
+      "file": "sfx/crash_heavy.m4a",
+      "duration": 1.45,
+      "bytes": 18557
+    },
+    "glass_break": {
+      "file": "sfx/glass_break.m4a",
+      "duration": 0.95,
+      "bytes": 12163
+    },
+    "scrape": {
+      "file": "sfx/scrape.m4a",
+      "duration": 0.8,
+      "bytes": 7768
+    },
+    "door_open": {
+      "file": "sfx/door_open.m4a",
+      "duration": 0.4,
+      "bytes": 4435
+    },
+    "door_close": {
+      "file": "sfx/door_close.m4a",
+      "duration": 0.349977,
+      "bytes": 4023
+    },
+    "horn": {
+      "file": "sfx/horn.m4a",
+      "duration": 0.65,
+      "bytes": 8693
+    },
+    "gear_shift": {
+      "file": "sfx/gear_shift.m4a",
+      "duration": 0.24,
+      "bytes": 3288
+    },
+    "backfire": {
+      "file": "sfx/backfire.m4a",
+      "duration": 0.58,
+      "bytes": 7764
+    },
+    "footstep": {
+      "file": "sfx/footstep.m4a",
+      "duration": 0.16,
+      "bytes": 2578
+    },
+    "footstep_sand": {
+      "file": "sfx/footstep_sand.m4a",
+      "duration": 0.22,
+      "bytes": 2707
+    },
+    "footstep_wet": {
+      "file": "sfx/footstep_wet.m4a",
+      "duration": 0.24,
+      "bytes": 3283
+    },
+    "jump": {
+      "file": "sfx/jump.m4a",
+      "duration": 0.2,
+      "bytes": 2873
+    },
+    "land": {
+      "file": "sfx/land.m4a",
+      "duration": 0.26,
+      "bytes": 3320
+    },
+    "body_fall": {
+      "file": "sfx/body_fall.m4a",
+      "duration": 0.45,
+      "bytes": 4969
+    },
+    "shout_police": {
+      "file": "sfx/shout_police.m4a",
+      "duration": 0.72,
+      "bytes": 9556
+    },
+    "shout_ped": {
+      "file": "sfx/shout_ped.m4a",
+      "duration": 0.44,
+      "bytes": 6556
+    },
+    "scream": {
+      "file": "sfx/scream.m4a",
+      "duration": 0.58,
+      "bytes": 7802
+    },
+    "pickup": {
+      "file": "sfx/pickup.m4a",
+      "duration": 0.36,
+      "bytes": 5344
+    },
+    "cash": {
+      "file": "sfx/cash.m4a",
+      "duration": 0.48,
+      "bytes": 4645
+    },
+    "ui_move": {
+      "file": "sfx/ui_move.m4a",
+      "duration": 0.064989,
+      "bytes": 1616
+    },
+    "ui_select": {
+      "file": "sfx/ui_select.m4a",
+      "duration": 0.15,
+      "bytes": 2366
+    },
+    "ui_back": {
+      "file": "sfx/ui_back.m4a",
+      "duration": 0.13,
+      "bytes": 2097
+    },
+    "checkpoint": {
+      "file": "sfx/checkpoint.m4a",
+      "duration": 0.58,
+      "bytes": 7884
+    },
+    "countdown": {
+      "file": "sfx/countdown.m4a",
+      "duration": 0.3,
+      "bytes": 3594
+    },
+    "countdown_go": {
+      "file": "sfx/countdown_go.m4a",
+      "duration": 0.58,
+      "bytes": 5877
+    },
+    "mission_pass": {
+      "file": "sfx/mission_pass.m4a",
+      "duration": 2.35,
+      "bytes": 29875
+    },
+    "mission_fail": {
+      "file": "sfx/mission_fail.m4a",
+      "duration": 2.05,
+      "bytes": 26434
+    },
+    "wanted_up": {
+      "file": "sfx/wanted_up.m4a",
+      "duration": 0.8,
+      "bytes": 10749
+    },
+    "busted": {
+      "file": "sfx/busted.m4a",
+      "duration": 1.85,
+      "bytes": 23807
+    },
+    "thunder": {
+      "file": "sfx/thunder.m4a",
+      "duration": 3.1,
+      "bytes": 38647
+    },
+    "camera_shutter": {
+      "file": "sfx/camera_shutter.m4a",
+      "duration": 0.19,
+      "bytes": 2331
+    }
+  },
+  "ambience": {
+    "city": {
+      "file": "ambience/city.m4a",
+      "loopStart": 0.12,
+      "loopEnd": 8.12,
+      "bytes": 68384
+    },
+    "sea": {
+      "file": "ambience/sea.m4a",
+      "loopStart": 0.12,
+      "loopEnd": 8.12,
+      "bytes": 68423
+    },
+    "rain": {
+      "file": "ambience/rain.m4a",
+      "loopStart": 0.12,
+      "loopEnd": 8.12,
+      "bytes": 68496
+    },
+    "wind": {
+      "file": "ambience/wind.m4a",
+      "loopStart": 0.12,
+      "loopEnd": 8.12,
+      "bytes": 68412
+    },
+    "highway": {
+      "file": "ambience/highway.m4a",
+      "loopStart": 0.12,
+      "loopEnd": 8.12,
+      "bytes": 68384
+    },
+    "night": {
+      "file": "ambience/night.m4a",
+      "loopStart": 0.12,
+      "loopEnd": 8.12,
+      "bytes": 68420
+    }
+  },
+  "music": {
+    "menu": {
+      "file": "music/menu.m4a",
+      "title": "Sacred Holes Nocturne (Menu Ambient)",
+      "loopStart": 0.12,
+      "loopEnd": 73.163469,
+      "duration": 73.0435,
+      "bytes": 970703
+    },
+    "radio_a": {
+      "file": "music/radio_a.m4a",
+      "title": "Merrow FM: Sunset Boulevard (Radio A)",
+      "loopStart": 0.12,
+      "loopEnd": 67.488413,
+      "duration": 67.3684,
+      "bytes": 935178
+    },
+    "radio_b": {
+      "file": "music/radio_b.m4a",
+      "title": "Sacred Holes Low: Harbor Haze (Radio B)",
+      "loopStart": 0.12,
+      "loopEnd": 65.574535,
+      "duration": 65.4545,
+      "bytes": 895198
+    },
+    "race": {
+      "file": "music/race.m4a",
+      "title": "Apex Rush (Race)",
+      "loopStart": 0.12,
+      "loopEnd": 71.761791,
+      "duration": 71.6418,
+      "bytes": 999417
+    },
+    "pursuit": {
+      "file": "music/pursuit.m4a",
+      "title": "Heat Five (Pursuit)",
+      "loopStart": 0.12,
+      "loopEnd": 68.691429,
+      "duration": 68.5714,
+      "bytes": 949247
+    }
+  }
+}

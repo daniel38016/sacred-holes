@@ -1,0 +1,322 @@
+[
+  {
+    "file": "props/ac_unit.glb",
+    "title": "Sacred Holes Urban Prop: ac_unit",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Commercial HVAC condenser unit with louvered casing and fan grille; 404 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/bench.glb",
+    "title": "Painted Wooden Bench",
+    "sourceUrl": "https://polyhaven.com/a/painted_wooden_bench",
+    "author": "Kirill Sannikov",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/painted_wooden_bench on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Decimated in Blender to 630 tris, normalized to ground centre +Y up +Z forward, compressed with Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/billboard_frame.glb",
+    "title": "Sacred Holes Urban Prop: billboard_frame",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Twin-pylon steel billboard truss with catwalk and floodlights; 1036 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/bollard.glb",
+    "title": "Sacred Holes Urban Prop: bollard",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Cast-iron coastal sidewalk bollard with reflective collar; 420 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/bus_stop.glb",
+    "title": "Sacred Holes Urban Prop: bus_stop",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Modern glass-and-steel transit shelter with bench and illuminated ad vitrine; 1392 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/bush.glb",
+    "title": "Sacred Holes Coastal Foliage: bush",
+    "sourceUrl": "procedural://tools/env/build_props_foliage.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built by build_props_foliage.py + Poly Haven CC0 bark verified on 2026-12-27",
+    "modifications": "Procedural coastal shrub geometry & botanical leaf cards; 1020 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/cafe_table_set.glb",
+    "title": "Outdoor Table Chair Set 01",
+    "sourceUrl": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+    "author": "James Ray Cock",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/outdoor_table_chair_set_01 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Decimated in Blender to 2575 tris, normalized to ground centre +Y up +Z forward, compressed with Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/cardboard_box.glb",
+    "title": "Cardboard Box 01",
+    "sourceUrl": "https://polyhaven.com/a/cardboard_box_01",
+    "author": "Rahul Chaudhary",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/cardboard_box_01 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Decimated in Blender to 1104 tris, normalized to ground centre +Y up +Z forward, compressed with Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/concrete_barrier.glb",
+    "title": "Concrete Road Barrier 02",
+    "sourceUrl": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/concrete_road_barrier_02 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Decimated in Blender to 1655 tris, normalized to ground centre +Y up +Z forward, compressed with Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/dumpster.glb",
+    "title": "Sacred Holes Urban Prop: dumpster",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Commercial front-loader ribbed steel dumpster with dual HDPE lids; 780 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/fire_hydrant.glb",
+    "title": "Fire Hydrant",
+    "sourceUrl": "https://polyhaven.com/a/fire_hydrant",
+    "author": "Gonçalo Felício",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/fire_hydrant on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Decimated in Blender to 2205 tris, normalized to ground centre +Y up +Z forward, compressed with Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/hedge.glb",
+    "title": "Sacred Holes Coastal Foliage: hedge",
+    "sourceUrl": "procedural://tools/env/build_props_foliage.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built by build_props_foliage.py + Poly Haven CC0 bark verified on 2026-12-27",
+    "modifications": "Procedural trimmed urban boxwood hedge & botanical leaf cards; 828 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/lifeguard_tower.glb",
+    "title": "Sacred Holes Urban Prop: lifeguard_tower",
+    "sourceUrl": "https://polyhaven.com/a/brown_planks_03",
+    "author": "Sacred Holes Asset Pipeline (procedural) + Poly Haven wood texture (CC0)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Stilted coastal wooden beach lifeguard tower with ladder and rescue buoy; 1604 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/lounger.glb",
+    "title": "Sacred Holes Urban Prop: lounger",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Reclining aluminum and striped sling beach sun lounger; 776 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/mailbox.glb",
+    "title": "Sacred Holes Urban Prop: mailbox",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Unbranded municipal street mail drop box; 612 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/newspaper_box.glb",
+    "title": "Sacred Holes Urban Prop: newspaper_box",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Unbranded coastal street newspaper dispenser box; 316 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/pallet.glb",
+    "title": "Sacred Holes Urban Prop: pallet",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Weathered timber 4-way shipping pallet; 968 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/palm_a.glb",
+    "title": "Sacred Holes Coastal Foliage: palm_a",
+    "sourceUrl": "https://polyhaven.com/a/palm_bark",
+    "author": "Sacred Holes Asset Pipeline (procedural) + Poly Haven bark (CC0)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built by build_props_foliage.py + Poly Haven CC0 bark verified on 2026-12-27",
+    "modifications": "Poly Haven palm_bark (CC0) + procedural curved palm geometry & botanical frond cards; 2078 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/palm_b.glb",
+    "title": "Sacred Holes Coastal Foliage: palm_b",
+    "sourceUrl": "https://polyhaven.com/a/palm_bark",
+    "author": "Sacred Holes Asset Pipeline (procedural) + Poly Haven bark (CC0)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built by build_props_foliage.py + Poly Haven CC0 bark verified on 2026-12-27",
+    "modifications": "Poly Haven palm_bark (CC0) + procedural tall date palm geometry & botanical frond cards; 2340 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/parking_meter.glb",
+    "title": "Sacred Holes Urban Prop: parking_meter",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Solar-topped steel sidewalk parking meter; 360 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/planter.glb",
+    "title": "Planter Box 01",
+    "sourceUrl": "https://polyhaven.com/a/planter_box_01",
+    "author": "James Ray Cock",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/planter_box_01 on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Decimated in Blender to 2024 tris, normalized to ground centre +Y up +Z forward, compressed with Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/police_barrier.glb",
+    "title": "Sacred Holes Urban Prop: police_barrier",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "A-frame steel roadblock barricade with blue/white reflective stripes and beacon; 504 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/roof_vent.glb",
+    "title": "Sacred Holes Urban Prop: roof_vent",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Galvanized rooftop louvered rotary ventilator; 448 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/street_lamp.glb",
+    "title": "Sacred Holes Urban Prop: street_lamp",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Modern 8m cantilevered LED street lamp with lamp_glow diffuser material; 592 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/traffic_cone.glb",
+    "title": "Sacred Holes Urban Prop: traffic_cone",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Heavy rubber-base safety cone with dual reflective collars; 404 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/traffic_light.glb",
+    "title": "Sacred Holes Urban Prop: traffic_light",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Cantilevered mast-arm intersection signal with tl_red, tl_amber, tl_green lenses; 2320 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/trash_can.glb",
+    "title": "Metal Trash Can",
+    "sourceUrl": "https://polyhaven.com/a/metal_trash_can",
+    "author": "GurJas Studios",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/metal_trash_can on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "Decimated in Blender to 1835 tris, normalized to ground centre +Y up +Z forward, compressed with Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/tree_a.glb",
+    "title": "Sacred Holes Coastal Foliage: tree_a",
+    "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+    "author": "Sacred Holes Asset Pipeline (procedural) + Poly Haven bark (CC0)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built by build_props_foliage.py + Poly Haven CC0 bark verified on 2026-12-27",
+    "modifications": "Poly Haven bark_brown_02 (CC0) + procedural live-oak street tree & botanical leaf cards; 3306 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/tree_b.glb",
+    "title": "Sacred Holes Coastal Foliage: tree_b",
+    "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+    "author": "Sacred Holes Asset Pipeline (procedural) + Poly Haven bark (CC0)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built by build_props_foliage.py + Poly Haven CC0 bark verified on 2026-12-27",
+    "modifications": "Poly Haven bark_brown_02 (CC0) + procedural boulevard street tree & botanical leaf cards; 3232 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/umbrella.glb",
+    "title": "Sacred Holes Urban Prop: umbrella",
+    "sourceUrl": "procedural://tools/env/build_props_urban.py",
+    "author": "Sacred Holes Asset Pipeline (procedural)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Scalloped 8-panel striped coastal beach umbrella with ribs; 492 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "props/water_tank.glb",
+    "title": "Sacred Holes Urban Prop: water_tank",
+    "sourceUrl": "https://polyhaven.com/a/brown_planks_03",
+    "author": "Sacred Holes Asset Pipeline (procedural) + Poly Haven wood texture (CC0)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "Built procedurally in Blender by build_props_urban.py on 2026-12-27",
+    "modifications": "Cedar-stave rooftop water tower on braced steel trestle with access ladder; 1464 tris; Meshopt + 512px KTX2"
+  },
+  {
+    "file": "kit/kit.glb",
+    "title": "Knight statue, cracked bell, candelabra, broken pew, rubble, cables, greatsword",
+    "sourceUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "author": "Claude, for this project",
+    "license": "Original work of this project",
+    "licenseUrl": "https://github.com/daniel38016/sacred-holes/tree/art-kit/art-kit",
+    "verified": "generated procedurally, no third-party pictures",
+    "modifications": "seven models in one file; converted (tools/env/build_kit.py)"
+  }
+]

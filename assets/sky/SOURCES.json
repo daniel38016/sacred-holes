@@ -1,0 +1,42 @@
+[
+  {
+    "file": "sky/day.webp",
+    "title": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+    "sourceUrl": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "author": "Greg Zaal, Jarod Guest",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/kloofendal_48d_partly_cloudy_puresky on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x2048 equirectangular; sun disc inpainted=True; lower hemisphere faded to horizon colour; encoded sqrt(clamp(linear/8.2916,0,1)) to WebP q=92"
+  },
+  {
+    "file": "sky/dusk.webp",
+    "title": "Kloppenheim 06 (Pure Sky)",
+    "sourceUrl": "https://polyhaven.com/a/kloppenheim_06_puresky",
+    "author": "Greg Zaal, Jarod Guest",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/kloppenheim_06_puresky on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x2048 equirectangular; sun disc inpainted=True; lower hemisphere faded to horizon colour; encoded sqrt(clamp(linear/10.3521,0,1)) to WebP q=92"
+  },
+  {
+    "file": "sky/night.webp",
+    "title": "Kloppenheim 02 (Pure Sky)",
+    "sourceUrl": "https://polyhaven.com/a/kloppenheim_02_puresky",
+    "author": "Greg Zaal, Jarod Guest",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/kloppenheim_02_puresky on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x2048 equirectangular; sun disc inpainted=True; lower hemisphere faded to horizon colour; encoded sqrt(clamp(linear/4.5903,0,1)) to WebP q=92"
+  },
+  {
+    "file": "sky/overcast.webp",
+    "title": "Kloofendal Overcast (Pure Sky)",
+    "sourceUrl": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "author": "Greg Zaal",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "verified": "verified via https://api.polyhaven.com/info/kloofendal_overcast_puresky on 2026-12-27 (Poly Haven CC0 1.0)",
+    "modifications": "4096x2048 equirectangular; sun disc inpainted=False; lower hemisphere faded to horizon colour; encoded sqrt(clamp(linear/7.1874,0,1)) to WebP q=92"
+  }
+]

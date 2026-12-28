@@ -1,0 +1,1112 @@
+[
+  {
+    "file": "engines/sport_1400_on.m4a",
+    "title": "Exotic Flat-Plane V8 1400 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 1400 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sport_1400_off.m4a",
+    "title": "Exotic Flat-Plane V8 1400 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 1400 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sport_2800_on.m4a",
+    "title": "Exotic Flat-Plane V8 2800 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 2800 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sport_2800_off.m4a",
+    "title": "Exotic Flat-Plane V8 2800 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 2800 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sport_4800_on.m4a",
+    "title": "Exotic Flat-Plane V8 4800 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 4800 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sport_4800_off.m4a",
+    "title": "Exotic Flat-Plane V8 4800 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 4800 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sport_7200_on.m4a",
+    "title": "Exotic Flat-Plane V8 7200 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 7200 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sport_7200_off.m4a",
+    "title": "Exotic Flat-Plane V8 7200 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 7200 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sport_whine.m4a",
+    "title": "Exotic Flat-Plane V8 Induction/Transmission Whine",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Harmonic turbo_race whine loop, periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_900_on.m4a",
+    "title": "Big-Block Cross-Plane V8 900 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 900 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_900_off.m4a",
+    "title": "Big-Block Cross-Plane V8 900 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 900 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_2000_on.m4a",
+    "title": "Big-Block Cross-Plane V8 2000 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 2000 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_2000_off.m4a",
+    "title": "Big-Block Cross-Plane V8 2000 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 2000 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_3600_on.m4a",
+    "title": "Big-Block Cross-Plane V8 3600 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 3600 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_3600_off.m4a",
+    "title": "Big-Block Cross-Plane V8 3600 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 3600 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_5400_on.m4a",
+    "title": "Big-Block Cross-Plane V8 5400 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 5400 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_5400_off.m4a",
+    "title": "Big-Block Cross-Plane V8 5400 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 5400 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/muscle_whine.m4a",
+    "title": "Big-Block Cross-Plane V8 Induction/Transmission Whine",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Harmonic supercharger whine loop, periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sedan_1000_on.m4a",
+    "title": "Refined Turbo Inline-4 1000 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (4 cyl, 1000 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sedan_1000_off.m4a",
+    "title": "Refined Turbo Inline-4 1000 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (4 cyl, 1000 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sedan_2300_on.m4a",
+    "title": "Refined Turbo Inline-4 2300 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (4 cyl, 2300 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sedan_2300_off.m4a",
+    "title": "Refined Turbo Inline-4 2300 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (4 cyl, 2300 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sedan_4000_on.m4a",
+    "title": "Refined Turbo Inline-4 4000 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (4 cyl, 4000 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sedan_4000_off.m4a",
+    "title": "Refined Turbo Inline-4 4000 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (4 cyl, 4000 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sedan_5800_on.m4a",
+    "title": "Refined Turbo Inline-4 5800 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (4 cyl, 5800 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/sedan_5800_off.m4a",
+    "title": "Refined Turbo Inline-4 5800 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (4 cyl, 5800 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/suv_900_on.m4a",
+    "title": "Torquey Heavy V6 900 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (6 cyl, 900 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/suv_900_off.m4a",
+    "title": "Torquey Heavy V6 900 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (6 cyl, 900 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/suv_1900_on.m4a",
+    "title": "Torquey Heavy V6 1900 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (6 cyl, 1900 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/suv_1900_off.m4a",
+    "title": "Torquey Heavy V6 1900 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (6 cyl, 1900 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/suv_3400_on.m4a",
+    "title": "Torquey Heavy V6 3400 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (6 cyl, 3400 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/suv_3400_off.m4a",
+    "title": "Torquey Heavy V6 3400 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (6 cyl, 3400 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/suv_5000_on.m4a",
+    "title": "Torquey Heavy V6 5000 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (6 cyl, 5000 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/suv_5000_off.m4a",
+    "title": "Torquey Heavy V6 5000 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (6 cyl, 5000 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_1000_on.m4a",
+    "title": "Pursuit Interceptor V8 1000 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 1000 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_1000_off.m4a",
+    "title": "Pursuit Interceptor V8 1000 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 1000 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_2200_on.m4a",
+    "title": "Pursuit Interceptor V8 2200 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 2200 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_2200_off.m4a",
+    "title": "Pursuit Interceptor V8 2200 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 2200 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_3900_on.m4a",
+    "title": "Pursuit Interceptor V8 3900 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 3900 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_3900_off.m4a",
+    "title": "Pursuit Interceptor V8 3900 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 3900 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_5900_on.m4a",
+    "title": "Pursuit Interceptor V8 5900 RPM (on-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 5900 RPM, on-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_5900_off.m4a",
+    "title": "Pursuit Interceptor V8 5900 RPM (off-load)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Combustion pulse model (8 cyl, 5900 RPM, off-load), periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/police_whine.m4a",
+    "title": "Pursuit Interceptor V8 Induction/Transmission Whine",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Harmonic interceptor whine loop, periodic pre/post padded AAC-LC 48kbps"
+  },
+  {
+    "file": "engines/tire_roll_asphalt.m4a",
+    "title": "Asphalt Tyre Roll Loop",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Procedural vehicle surface/squeal/wind/siren loop, periodic pre/post padded AAC-LC 56kbps"
+  },
+  {
+    "file": "engines/tire_roll_wet.m4a",
+    "title": "Wet Road Tyre Spray Loop",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Procedural vehicle surface/squeal/wind/siren loop, periodic pre/post padded AAC-LC 56kbps"
+  },
+  {
+    "file": "engines/tire_roll_sand.m4a",
+    "title": "Sand Tyre Crunch Loop",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Procedural vehicle surface/squeal/wind/siren loop, periodic pre/post padded AAC-LC 56kbps"
+  },
+  {
+    "file": "engines/tire_roll_grass.m4a",
+    "title": "Grass Tyre Rustle Loop",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Procedural vehicle surface/squeal/wind/siren loop, periodic pre/post padded AAC-LC 56kbps"
+  },
+  {
+    "file": "engines/tire_squeal_asphalt.m4a",
+    "title": "Asphalt Tyre Squeal Loop",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Procedural vehicle surface/squeal/wind/siren loop, periodic pre/post padded AAC-LC 56kbps"
+  },
+  {
+    "file": "engines/tire_squeal_loose.m4a",
+    "title": "Wet & Loose Surface Skid Loop",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Procedural vehicle surface/squeal/wind/siren loop, periodic pre/post padded AAC-LC 56kbps"
+  },
+  {
+    "file": "engines/wind_rush.m4a",
+    "title": "Vehicle Aerodynamic Wind Loop",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Procedural vehicle surface/squeal/wind/siren loop, periodic pre/post padded AAC-LC 56kbps"
+  },
+  {
+    "file": "engines/siren_wail.m4a",
+    "title": "Pursuit Cruiser Electronic Siren Loop",
+    "sourceUrl": "self-synthesized (tools/audio/gen_engines.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_engines.py",
+    "modifications": "Procedural vehicle surface/squeal/wind/siren loop, periodic pre/post padded AAC-LC 56kbps"
+  },
+  {
+    "file": "sfx/pistol.m4a",
+    "title": "9mm Pistol Gunshot",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Layered supersonic crack, swept propellant blast, 9mm breech body, slide snap, urban street IR tail; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/smg.m4a",
+    "title": "Submachine Gun Shot",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Tight high-rate SMG muzzle crack, punchy mid-snap, fast bolt clack, short urban reflection; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/shotgun.m4a",
+    "title": "12-Gauge Shotgun Blast",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Heavy 12-gauge chest-thump sub boom, broadband propellant blast, barrel ring, wide urban canyon tail; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/rifle.m4a",
+    "title": "Assault Rifle Gunshot",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "High-velocity supersonic whip-crack, full rifle breech punch, metallic bolt cycle, coastal street echo; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/rocket_fire.m4a",
+    "title": "Rocket Launcher Ignition & Whoosh",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Igniter thump, tube modal resonance, sweeping pressurized exhaust jet, urban tail; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/explosion.m4a",
+    "title": "Heavy Explosion Detonation",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Shock transient, 95->28Hz sub-bass drop, sweeping fire turbulence, debris crackles, urban canyon tail; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/reload_pistol.m4a",
+    "title": "Pistol Magazine & Slide Reload",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Multi-stage modal metallic clicks: mag release, mag seat, slide rack; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/reload_rifle.m4a",
+    "title": "Rifle Magazine & Bolt Reload",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Heavy rifle mag out/in thuds and two-stage bolt carrier rack; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/reload_shotgun.m4a",
+    "title": "Shotgun Shell Insert & Pump Rack",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Twin shell-tube clicks followed by heavy two-stroke pump-action rack; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/dry_fire.m4a",
+    "title": "Weapon Dry Fire Click",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Short high-frequency metallic firing-pin strike; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/hit_marker.m4a",
+    "title": "Hit Confirmation Marker",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Crisp transient tactile tick for instant hit feedback; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/head_marker.m4a",
+    "title": "Headshot Confirmation Marker",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Bright multi-harmonic crystalline dink for headshot feedback; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/impact_metal.m4a",
+    "title": "Bullet Metal Impact & Ricochet",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Inharmonic steel plate modal ping with brief ricochet chirp; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/impact_concrete.m4a",
+    "title": "Bullet Concrete Impact",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Dry brittle stone fracture transient with granular dust scatter; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/impact_glass.m4a",
+    "title": "Bullet Glass Impact",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "High crystalline fracture crack plus 24 modal glass shard pings; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/impact_flesh_soft.m4a",
+    "title": "Soft Damped Body Impact",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Bloodless low-mid muted fabric/body thud; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/whiz.m4a",
+    "title": "Supersonic Bullet Near-Miss Whiz",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Stereo-panned Doppler air tear and supersonic shock crack; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/crash_light.m4a",
+    "title": "Light Vehicle Fender Crash",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Bumper impact thump, sheet-metal modal rattle, light crunch; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/crash_heavy.m4a",
+    "title": "Heavy Vehicle Collision",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Deep frame impact sub-boom, multi-stage crumpled metal modes, glass shatter spray, urban tail; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/glass_break.m4a",
+    "title": "Windshield & Window Glass Shatter",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Initial fracture burst followed by 65 stereo-scattered crystalline glass shard modes; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/scrape.m4a",
+    "title": "Vehicle Metal-on-Asphalt Scrape",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Chatter-modulated metallic screech modes layered with broadband asphalt grinding; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/door_open.m4a",
+    "title": "Car Door Latch & Open",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Handle release click, latch unseat, damped seal swing whoosh; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/door_close.m4a",
+    "title": "Car Door Heavy Close",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Heavy low-frequency damped cabin thump with tight mechanical latch catch; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/horn.m4a",
+    "title": "Dual-Tone Automotive Horn",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "F4+A4 dual-diaphragm automotive horn with rich brass harmonics and street reflection; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/gear_shift.m4a",
+    "title": "Sequential Gearbox Shift & Blow-Off",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Mechanical gearbox engagement clunk with brief fluttered wastegate hiss; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/backfire.m4a",
+    "title": "Exhaust Overrun Backfire Crackle",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Triple exhaust detonation pops with pipe resonance and street slapback; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/footstep.m4a",
+    "title": "Asphalt Sneaker Footstep",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Heel impact thud and short rubber-on-asphalt grit scuff; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/footstep_sand.m4a",
+    "title": "Coastal Beach Sand Footstep",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Soft low sand cushion plus 32 micro-granular sand-shift bursts; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/footstep_wet.m4a",
+    "title": "Wet Puddle Footstep",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Damp sole slap, high-frequency puddle spray, and rising water-droplet plips; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/jump.m4a",
+    "title": "Character Jump Effort & Push-Off",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Sneaker push-off scuff, upward subtle low impulse, jacket cloth rustle; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/land.m4a",
+    "title": "Character Two-Foot Landing",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Double-foot ground impact thud with asphalt sole grit; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/body_fall.m4a",
+    "title": "Heavy Body Fall Thud",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Two-stage heavy muffled low-frequency fall impact and cloth settle; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/shout_police.m4a",
+    "title": "Police Radio Dispatch Shout",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Synthetic non-real-person radio squelch + compressed walkie-talkie bandpass formant bark; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/shout_ped.m4a",
+    "title": "Synthetic Pedestrian Startled Callout",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Short synthetic formant vocal exclamation with urban street reflection; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/scream.m4a",
+    "title": "Synthetic Startled Crowd Yelp",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Short synthetic high-formant startled yelp with street reflection; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/pickup.m4a",
+    "title": "Item Pickup Chime",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Bright D5-A5-D6 rising synth pickup chime; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/cash.m4a",
+    "title": "Cash Bill & Coin Shimmer",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Paper bill snap followed by bright E6+A6 metallic register shimmer; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/ui_move.m4a",
+    "title": "UI Focus Move Tick",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Clean soft-attack tactile focus tick; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/ui_select.m4a",
+    "title": "UI Confirm Select",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Modern rising fifth confirmation chime; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/ui_back.m4a",
+    "title": "UI Back Cancel",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Soft downward two-step back confirmation tone; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/checkpoint.m4a",
+    "title": "Race Checkpoint Chime",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Uplifting C-major arpeggiated motorsport checkpoint shimmer; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/countdown.m4a",
+    "title": "Race Start Countdown Beep",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Motorsport amber-light 440Hz harmonic countdown pulse; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/countdown_go.m4a",
+    "title": "Race Start Green Light Go",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Bright A5+E6+A6 green-light motorsport launch tone; AAC-LC 64k"
+  },
+  {
+    "file": "sfx/mission_pass.m4a",
+    "title": "Mission Passed Fanfare",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Triumphant F-major-9th neo-noir synth-brass fanfare with cinematic drum resolution; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/mission_fail.m4a",
+    "title": "Mission Failed Sting",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Dark descending D-minor to Bb brass sting with low sub thud; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/wanted_up.m4a",
+    "title": "Wanted Level Escalation Alert",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Tense police radar tritone double-pulse layered with dark synth-brass stab; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/busted.m4a",
+    "title": "Busted Arrest Sting",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Heavy steel cell slam, descending siren power-down, and dark low brass resolution; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/thunder.m4a",
+    "title": "Coastal Storm Thunderclap",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Lightning crack transient plus stereo rolling 28-290Hz storm-cloud rumble; AAC-LC 96k"
+  },
+  {
+    "file": "sfx/camera_shutter.m4a",
+    "title": "Photo Mode Camera Shutter",
+    "sourceUrl": "self-synthesized (tools/audio/gen_sfx.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_sfx.py",
+    "modifications": "Dual-stage DSLR mirror slap and focal-plane shutter curtain click; AAC-LC 64k"
+  },
+  {
+    "file": "ambience/city.m4a",
+    "title": "Port Merrow Downtown Ambience",
+    "sourceUrl": "self-synthesized (tools/audio/gen_ambience.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_ambience.py",
+    "modifications": "Layered urban low-frequency HVAC bed, diffuse stereo street wash, subtle canyon air; 8.0s periodic pre/post padded stereo AAC-LC 64kbps"
+  },
+  {
+    "file": "ambience/sea.m4a",
+    "title": "Coastal Ocean Surf & Breakers",
+    "sourceUrl": "self-synthesized (tools/audio/gen_ambience.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_ambience.py",
+    "modifications": "Stereo rolling wave envelopes shaping deep undertow, breaking surf, and white-foam hiss; 8.0s periodic pre/post padded stereo AAC-LC 64kbps"
+  },
+  {
+    "file": "ambience/rain.m4a",
+    "title": "Coastal Urban Rain Shower",
+    "sourceUrl": "self-synthesized (tools/audio/gen_ambience.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_ambience.py",
+    "modifications": "Layered high mist, pavement patter, low storm hum, and 750 stereo micro-droplet impacts; 8.0s periodic pre/post padded stereo AAC-LC 64kbps"
+  },
+  {
+    "file": "ambience/wind.m4a",
+    "title": "Coastal Gusting Wind",
+    "sourceUrl": "self-synthesized (tools/audio/gen_ambience.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_ambience.py",
+    "modifications": "Stereo-modulated sub-wind pressure, mid air turbulence, and subtle whistling breeze; 8.0s periodic pre/post padded stereo AAC-LC 64kbps"
+  },
+  {
+    "file": "ambience/highway.m4a",
+    "title": "Elevated Highway Traffic Bed",
+    "sourceUrl": "self-synthesized (tools/audio/gen_ambience.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_ambience.py",
+    "modifications": "Continuous tire-on-concrete roar layered with three stereo passing-vehicle whooshes; 8.0s periodic pre/post padded stereo AAC-LC 64kbps"
+  },
+  {
+    "file": "ambience/night.m4a",
+    "title": "Coastal Night Air & Crickets",
+    "sourceUrl": "self-synthesized (tools/audio/gen_ambience.py)",
+    "author": "Sacred Holes Audio Pipeline (original procedural synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "generated offline 2026-12-27 via tools/audio/gen_ambience.py",
+    "modifications": "Hushed low coastal night floor with subtle integer-periodic stereo cricket chorus; 8.0s periodic pre/post padded stereo AAC-LC 64kbps"
+  },
+  {
+    "file": "music/menu.m4a",
+    "title": "Sacred Holes Nocturne (Menu Ambient)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_music.py)",
+    "author": "Sacred Holes Audio Pipeline (original composition & synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "composed and rendered offline 2026-12-27 via tools/audio/gen_music.py",
+    "modifications": "92 BPM 28-bar coastal neo-noir synthwave/ambient original composition; circular reverb/delay seamless loop, pre/post padded stereo AAC-LC 104kbps"
+  },
+  {
+    "file": "music/radio_a.m4a",
+    "title": "Merrow FM: Sunset Boulevard (Radio A)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_music.py)",
+    "author": "Sacred Holes Audio Pipeline (original composition & synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "composed and rendered offline 2026-12-27 via tools/audio/gen_music.py",
+    "modifications": "114 BPM 32-bar sunlit coastal synth-funk / nu-disco original cruising track; circular reverb/delay seamless loop, pre/post padded stereo AAC-LC 104kbps"
+  },
+  {
+    "file": "music/radio_b.m4a",
+    "title": "Sacred Holes Low: Harbor Haze (Radio B)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_music.py)",
+    "author": "Sacred Holes Audio Pipeline (original composition & synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "composed and rendered offline 2026-12-27 via tools/audio/gen_music.py",
+    "modifications": "88 BPM 24-bar coastal lo-fi jazz-hop Rhodes groove original cruising track; circular reverb/delay seamless loop, pre/post padded stereo AAC-LC 104kbps"
+  },
+  {
+    "file": "music/race.m4a",
+    "title": "Apex Rush (Race)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_music.py)",
+    "author": "Sacred Holes Audio Pipeline (original composition & synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "composed and rendered offline 2026-12-27 via tools/audio/gen_music.py",
+    "modifications": "134 BPM 40-bar high-energy electro-breakbeat racing track with breakdown and drop; circular reverb/delay seamless loop, pre/post padded stereo AAC-LC 104kbps"
+  },
+  {
+    "file": "music/pursuit.m4a",
+    "title": "Heat Five (Pursuit)",
+    "sourceUrl": "self-synthesized (tools/audio/gen_music.py)",
+    "author": "Sacred Holes Audio Pipeline (original composition & synthesis)",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified": "composed and rendered offline 2026-12-27 via tools/audio/gen_music.py",
+    "modifications": "140 BPM 40-bar tense E-Phrygian cinematic chase track with ostinato strings, taikos, brass, and Reese bass; circular reverb/delay seamless loop, pre/post padded stereo AAC-LC 104kbps"
+  }
+]

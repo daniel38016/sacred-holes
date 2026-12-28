@@ -1,0 +1,158 @@
+{
+  "asphalt": {
+    "size": 2.1,
+    "roughMean": 0.661,
+    "avgColor": "#444546"
+  },
+  "asphalt_worn": {
+    "size": 3,
+    "roughMean": 0.77,
+    "avgColor": "#5b5a55"
+  },
+  "sidewalk": {
+    "size": 1.8,
+    "roughMean": 0.786,
+    "avgColor": "#867b6f"
+  },
+  "concrete": {
+    "size": 2,
+    "roughMean": 0.495,
+    "avgColor": "#cdceb9"
+  },
+  "brick_red": {
+    "size": 3,
+    "roughMean": 0.91,
+    "avgColor": "#644a3c"
+  },
+  "plaster": {
+    "size": 3,
+    "roughMean": 0.622,
+    "avgColor": "#9d8c78"
+  },
+  "stone": {
+    "size": 3,
+    "roughMean": 0.879,
+    "avgColor": "#c5a580"
+  },
+  "metal_painted": {
+    "size": 2.5,
+    "roughMean": 0.284,
+    "avgColor": "#293e4c"
+  },
+  "brick_dark": {
+    "size": 1.9,
+    "roughMean": 0.788,
+    "avgColor": "#44342f"
+  },
+  "brick_white": {
+    "size": 2,
+    "roughMean": 0.931,
+    "avgColor": "#a6998d"
+  },
+  "concrete_worn": {
+    "size": 3,
+    "roughMean": 0.541,
+    "avgColor": "#565754"
+  },
+  "granite": {
+    "size": 2,
+    "roughMean": 0.771,
+    "avgColor": "#716456"
+  },
+  "marble": {
+    "size": 1.5,
+    "roughMean": 0.506,
+    "avgColor": "#b19d79"
+  },
+  "roof_gravel": {
+    "size": 2,
+    "roughMean": 0.473,
+    "avgColor": "#aba69c"
+  },
+  "roof_tiles": {
+    "size": 2.5,
+    "roughMean": 0.917,
+    "avgColor": "#91502b"
+  },
+  "sand": {
+    "size": 2.5,
+    "roughMean": 0.593,
+    "avgColor": "#cbb893"
+  },
+  "grass": {
+    "size": 2,
+    "roughMean": 0.702,
+    "avgColor": "#65842c"
+  },
+  "dirt": {
+    "size": 1.3,
+    "roughMean": 0.527,
+    "avgColor": "#735b3e"
+  },
+  "wood_planks": {
+    "size": 1,
+    "roughMean": 0.517,
+    "avgColor": "#6b645a"
+  },
+  "bark": {
+    "size": 1,
+    "roughMean": 0.902,
+    "avgColor": "#5f5640"
+  },
+  "paving_plaza": {
+    "size": 1.92,
+    "roughMean": 0.891,
+    "avgColor": "#675e53"
+  },
+  "metal_corrugated": {
+    "size": 2.7,
+    "roughMean": 0.521,
+    "avgColor": "#585851"
+  },
+  "tiles_ceramic": {
+    "size": 1.5,
+    "roughMean": 0.514,
+    "avgColor": "#b49f8a"
+  },
+  "decal_cracks": {
+    "size": 2.0,
+    "roughMean": 0.9,
+    "avgColor": "#282624"
+  },
+  "decal_grime": {
+    "size": 2.5,
+    "roughMean": 0.85,
+    "avgColor": "#2b2824"
+  },
+  "noise_rgba": {
+    "size": 1.0,
+    "roughMean": 0.5,
+    "avgColor": "#808080",
+    "channels": [
+      "perlin_fbm",
+      "worley_f1",
+      "white",
+      "blue_ish"
+    ]
+  },
+  "water_nrm": {
+    "size": 6.0,
+    "roughMean": 0.05,
+    "avgColor": "#8080ff"
+  },
+  "brick_city": {
+    "size": 1.4,
+    "roughMean": 0.9,
+    "avgColor": "#bcbcbc"
+  },
+  "stucco": {
+    "size": 2.0,
+    "roughMean": 0.8,
+    "avgColor": "#bcbcbc"
+  },
+  "ashlar": {
+    "size": 3,
+    "roughMean": 0.88,
+    "avgColor": "#bcbcbc"
+  }
+}

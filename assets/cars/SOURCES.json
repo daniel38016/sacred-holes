@@ -1,0 +1,162 @@
+[
+  {
+    "file": "sport.glb",
+    "title": "Car Concept",
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "author": "Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH; based on the CC0 concept car 004 by Unity Fan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Models/CarConcept/LICENSE.md and metadata.json in KhronosGroup/glTF-Sample-Assets, checked on 2026-12-27: CC-BY-4.0 for the model and textures (Khronos logos excluded, and removed here)",
+    "modifications": "Removed all Khronos logos/badges and KHR_materials_variants; straightened pre-steered front wheels; rescaled to real-world supercar dimensions (4.543 x 1.999 x 1.153 m) with origin at ground level mid-axle (+Z forward, +X left); rebuilt PLAN.md node hierarchy (body, door_FL, door_FR, steering_wheel, hub_FL/FR/RL/RR with spinning wheel_XX and non-spinning caliper_XX); remapped materials to plain untextured paint and contract names; added procedural Port Merrow Coast KTX2 license plate; applied weighted normals and Meshopt compression."
+  },
+  {
+    "file": "sport_lod1.glb",
+    "title": "Car Concept LOD1",
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "author": "Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH; based on the CC0 concept car 004 by Unity Fan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Models/CarConcept/LICENSE.md and metadata.json in KhronosGroup/glTF-Sample-Assets, checked on 2026-12-27: CC-BY-4.0 for the model and textures (Khronos logos excluded, and removed here)",
+    "modifications": "Decimated LOD1 variant (<= 7,000 tris) preserving PLAN.md node hierarchy and materials; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "sedan.glb",
+    "title": "Generic Electric sedan vector",
+    "sourceUrl": "https://sketchfab.com/3d-models/generic-electric-sedan-vector-95f32d0d23bf4db48b1b28843385685f",
+    "author": "Antonis_zks",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API https://api.sketchfab.com/v3/models/95f32d0d23bf4db48b1b28843385685f verified on 2026-12-27 (license slug: by / CC Attribution); downloaded via HuggingFace allenai/objaverse",
+    "modifications": "Shaved unbranded fascia; rescaled to real-world touring sedan dimensions (4.803 x 1.878 x 1.401 m) with mid-axle ground origin; replaced wheels with procedural dished 10-spoke alloys, ventilated discs, and calipers under hub_FL/FR/RL/RR; built full procedural 3D interior cabin (seats, dash, console, pedals, separate steering_wheel node); separated head/tail/brake/reverse/indicator lamps and clear lenses; added quad chrome exhausts and procedural Port Merrow Coast KTX2 plates; weighted normals + Meshopt compression."
+  },
+  {
+    "file": "sedan_lod1.glb",
+    "title": "Generic Electric sedan vector LOD1",
+    "sourceUrl": "https://sketchfab.com/3d-models/generic-electric-sedan-vector-95f32d0d23bf4db48b1b28843385685f",
+    "author": "Antonis_zks",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Decimated LOD1 variant (<= 7,000 tris) preserving hub/wheel hierarchy; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "police.glb",
+    "title": "Port Merrow Police Interceptor (derived from Generic Electric sedan vector)",
+    "sourceUrl": "https://sketchfab.com/3d-models/generic-electric-sedan-vector-95f32d0d23bf4db48b1b28843385685f",
+    "author": "Antonis_zks",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API https://api.sketchfab.com/v3/models/95f32d0d23bf4db48b1b28843385685f verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Derivative of sedan build with procedural police pursuit kit: aerodynamic roof LED light bar and grille strobes with light_red/light_blue materials, heavy push bumper, A-pillar spotlight, twin VHF whip antennas, pursuit 6-spoke wheels, shrinkwrapped original 'PORT MERROW POLICE' KTX2 livery decals on doors/hood/trunk, and 'PORT MERROW EXEMPT' plate; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "police_lod1.glb",
+    "title": "Port Merrow Police Interceptor LOD1",
+    "sourceUrl": "https://sketchfab.com/3d-models/generic-electric-sedan-vector-95f32d0d23bf4db48b1b28843385685f",
+    "author": "Antonis_zks",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Decimated LOD1 variant (<= 7,000 tris) preserving light bar, push bumper, and hub/wheel hierarchy; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "taxi.glb",
+    "title": "Port Merrow Cab (derived from Generic Electric sedan vector)",
+    "sourceUrl": "https://sketchfab.com/3d-models/generic-electric-sedan-vector-95f32d0d23bf4db48b1b28843385685f",
+    "author": "Antonis_zks",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API https://api.sketchfab.com/v3/models/95f32d0d23bf4db48b1b28843385685f verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Derivative of sedan build in yellow taxi paint with procedural illuminated roof TAXI sign, shrinkwrapped original 'PORT MERROW CAB' checkered KTX2 door livery, and yellow taxi plate; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "taxi_lod1.glb",
+    "title": "Port Merrow Cab LOD1",
+    "sourceUrl": "https://sketchfab.com/3d-models/generic-electric-sedan-vector-95f32d0d23bf4db48b1b28843385685f",
+    "author": "Antonis_zks",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Decimated LOD1 variant (<= 7,000 tris) preserving roof sign and hub/wheel hierarchy; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "suv.glb",
+    "title": "Urban '10 - Low poly model",
+    "sourceUrl": "https://sketchfab.com/3d-models/urban-10-low-poly-model-2866efdfa943484391ef8313768e074d",
+    "author": "Daniel Zhabotinsky",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API https://api.sketchfab.com/v3/models/2866efdfa943484391ef8313768e074d verified on 2026-12-27 (license slug: by / CC Attribution); downloaded via HuggingFace allenai/objaverse",
+    "modifications": "Rescaled to real-world SUV dimensions (4.775 x 1.969 x 1.735 m) with mid-axle ground origin; applied crease-aware Catmull-Clark subdivision and weighted normals to body and trim; separated front glass vs rear privacy glass_tint and head/tail/brake/reverse/indicator lamps with sculpted curved clear lenses; replaced flat interior void with full procedural 3D SUV interior + steering_wheel node; replaced wheels with procedural 6-twin-spoke SUV alloys, discs, and calipers under hub_FL/FR/RL/RR; added brushed-chrome roof rails, crossbars, tucked skid plates, dual chrome exhausts, and Port Merrow KTX2 plates; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "suv_lod1.glb",
+    "title": "Urban '10 - Low poly model LOD1",
+    "sourceUrl": "https://sketchfab.com/3d-models/urban-10-low-poly-model-2866efdfa943484391ef8313768e074d",
+    "author": "Daniel Zhabotinsky",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Decimated LOD1 variant (<= 7,000 tris) preserving hub/wheel hierarchy; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "muscle.glb",
+    "title": "Vanguard - Fictional Muscle Car",
+    "sourceUrl": "https://sketchfab.com/3d-models/vanguard-fictional-muscle-car-194ab4697e7a46be8ffb5103f877cd59",
+    "author": "SimonStrikesBack",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API https://api.sketchfab.com/v3/models/194ab4697e7a46be8ffb5103f877cd59 verified on 2026-12-27 (license slug: by / CC Attribution); downloaded via HuggingFace allenai/objaverse",
+    "modifications": "Removed all emblems/badges; rescaled to real-world muscle car dimensions (4.835 x 1.954 x 1.373 m) with mid-axle ground origin; applied crease-aware Catmull-Clark subdivision and weighted normals to body, doors, fastback roof, and racing stripes (paint + paint2); replaced wheels with procedural staggered deep-dish 5-spoke classic muscle mags, slotted discs, and red calipers under hub_FL/FR/RL/RR; built sculpted procedural muscle interior + separate steering_wheel node; added rear ducktail spoiler, flush headlamp lenses, underbody floor tray, and Port Merrow Coast KTX2 plates; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "muscle_lod1.glb",
+    "title": "Vanguard - Fictional Muscle Car LOD1",
+    "sourceUrl": "https://sketchfab.com/3d-models/vanguard-fictional-muscle-car-194ab4697e7a46be8ffb5103f877cd59",
+    "author": "SimonStrikesBack",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Decimated LOD1 variant (<= 7,000 tris) preserving hub/wheel hierarchy; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "pickup.glb",
+    "title": "Conquer '89 Pickup - Low poly model",
+    "sourceUrl": "https://sketchfab.com/3d-models/conquer-89-pickup-low-poly-model-6c48c94be8974dc7a5932f697c0ba68f",
+    "author": "Daniel Zhabotinsky",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API https://api.sketchfab.com/v3/models/6c48c94be8974dc7a5932f697c0ba68f verified on 2026-12-27 (license slug: by / CC Attribution); downloaded via HuggingFace allenai/objaverse",
+    "modifications": "Replaced source numberplates with Port Merrow Coast KTX2 plates; rescaled to real-world 4x4 pickup dimensions (5.099 x 1.980 x 1.880 m) with mid-axle ground origin; applied crease-aware Catmull-Clark subdivision and weighted normals to painted body panels, bullbar, and rollbar; separated head/tail/brake/reverse/indicator lamps with offset curved headlamp lenses; extracted centered steering_wheel node; replaced wheels with procedural 6-twin-spoke 4x4 alloys, ventilated discs, and calipers under hub_FL/FR/RL/RR; added chrome exhaust tip; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "pickup_lod1.glb",
+    "title": "Conquer '89 Pickup - Low poly model LOD1",
+    "sourceUrl": "https://sketchfab.com/3d-models/conquer-89-pickup-low-poly-model-6c48c94be8974dc7a5932f697c0ba68f",
+    "author": "Daniel Zhabotinsky",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Decimated LOD1 variant (<= 7,000 tris) preserving hub/wheel hierarchy; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "van.glb",
+    "title": "Shvan '92 - Low poly model",
+    "sourceUrl": "https://sketchfab.com/3d-models/shvan-92-low-poly-model-09d718c9cf72401b8534d265a06a803f",
+    "author": "Daniel Zhabotinsky",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API https://api.sketchfab.com/v3/models/09d718c9cf72401b8534d265a06a803f verified on 2026-12-27 (license slug: by / CC Attribution); downloaded via HuggingFace allenai/objaverse",
+    "modifications": "Removed generic badges and source numberplates; rescaled to real-world cargo van dimensions (5.050 x 2.120 x 2.080 m) with mid-axle ground origin; applied crease-aware Catmull-Clark subdivision and weighted normals to painted panels; separated head/tail/brake/reverse/indicator lamps with curved clear headlamp lenses; extracted centered steering_wheel node; replaced wheels with procedural 6-spoke heavy-duty wheels, discs, and calipers under hub_FL/FR/RL/RR; added Port Merrow Coast KTX2 plates; Meshopt + KTX2 compressed."
+  },
+  {
+    "file": "van_lod1.glb",
+    "title": "Shvan '92 - Low poly model LOD1",
+    "sourceUrl": "https://sketchfab.com/3d-models/shvan-92-low-poly-model-09d718c9cf72401b8534d265a06a803f",
+    "author": "Daniel Zhabotinsky",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verified": "Sketchfab public API verified on 2026-12-27 (CC-BY-4.0)",
+    "modifications": "Decimated LOD1 variant (<= 7,000 tris) preserving hub/wheel hierarchy; Meshopt + KTX2 compressed."
+  }
+]
